@@ -1,0 +1,66 @@
+/* [project]/app/components/Hero/Hero.module.css [app-client] (css) */
+.Hero-module__PycF7W__hero {
+  background-image: var(--hero-bg);
+  color: #fff;
+  background-position: center;
+  background-size: cover;
+  flex-direction: column;
+  justify-content: center;
+  height: 500px;
+  padding: 60px;
+  display: flex;
+}
+
+.Hero-module__PycF7W__btn {
+  color: #111;
+  cursor: pointer;
+  background-color: #ffbc7f;
+  border: none;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 238px;
+  height: 48px;
+  font-size: 16px;
+  font-weight: 300;
+  display: flex;
+}
+
+.Hero-module__PycF7W__title {
+  margin-bottom: 28px;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 40px;
+}
+
+.Hero-module__PycF7W__description {
+  width: 519px;
+  margin-bottom: 28px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+/* [project]/app/components/HomeInfo/HomeInfo.module.css [app-client] (css) */
+
+
+/* [project]/app/components/BookCard/BookCard.module.css [app-client] (css) */
+
+
+/* [project]/app/components/FavoritesBooks/FavoritesBooks.module.css [app-client] (css) */
+
+
+/* [project]/app/components/ChanceForm/ChanceForm.module.css [app-client] (css) */
+
+
+/* [project]/app/components/BookChance/BookChance.module.css [app-client] (css) */
+
+
+/* [project]/app/components/FeedbackCard/FeedbackCard.module.css [app-client] (css) */
+
+
+/* [project]/app/components/Feedback/Feedback.module.css [app-client] (css) */
+
+
+/*# sourceMappingURL=app_components_a40d51ba._.css.map*/

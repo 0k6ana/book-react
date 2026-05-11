@@ -1,6 +1,6 @@
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
-import './globals.css';
+import "./globals.css";
 
 export default function RootLayout({
   children,
@@ -10,10 +10,7 @@ export default function RootLayout({
   return (
     <html lang="uk">
       <body>
-        <div className="heroWrapper">
-          <Header />
-          {children}
-        </div>
+        {children}
         <Footer />
       </body>
     </html>

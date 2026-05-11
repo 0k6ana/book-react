@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/oksana/Desktop/projects/book-react/app/contacts/page.tsx"],"sourcesContent":["//саtalog page\nimport BooksGrid from \"@/components/books/BooksGrid\";\n\nexport default function About() {\n  return (\n    <main>\n      <h1>Про нас</h1>\n    </main>\n  );\n}"],"names":[],"mappings":"AAAA,cAAc;;;;;;;AAGC,SAAS;IACtB,qBACE,8OAAC;kBACC,cAAA,8OAAC;sBAAG;;;;;;;;;;;AAGV"}}]
+}

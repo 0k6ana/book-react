@@ -1,12 +1,24 @@
 import styles from "./Hero.module.css";
+import Image from "next/image";
 
 export default function Hero() {
   return (
     <section className={styles.hero}>
-      <h1>Знайди книгу, що змінить твій день</h1>
-      <p>Тисячі історій, ідей та світів в одному місці</p>
+      <div className={styles.container}>
+      <h1 className={styles.title}>Знайди книгу, що змінить твій день.
+        <br /> А може, і життя.</h1>
+      <p className={styles.description}>Тисячі історій, ідей та світів — у кілька кліків від тебе. Новинки, бестселери, українські видання та рідкісні екземпляри — усе в одному місці.</p>
 
-      <button>Переглянути каталог</button>
+      <button className={styles.btn}>
+        Переглянути книги
+          <Image
+         src="/icons/arrow.svg"
+         width={28}
+         height={28}
+         alt="arrow"
+        />
+      </button>
+      </div>
     </section>
   );
 }

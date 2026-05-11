@@ -1,0 +1,154 @@
+/* [project]/app/components/Header/Header.module.css [app-client] (css) */
+.Header-module__D5nTzG__header {
+  background: none;
+  padding: 20px 16px;
+}
+
+.Header-module__D5nTzG__container {
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.Header-module__D5nTzG__logoBlock {
+  align-items: center;
+  gap: 10px;
+  display: flex;
+}
+
+.Header-module__D5nTzG__logo {
+  color: #fb9132;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.Header-module__D5nTzG__actions {
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+
+.Header-module__D5nTzG__cartBtn, .Header-module__D5nTzG__burger {
+  cursor: pointer;
+  background: none;
+  border: none;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  display: flex;
+}
+
+.Header-module__D5nTzG__divider {
+  color: #6c2d2c;
+  font-size: 20px;
+}
+
+.Header-module__D5nTzG__overlay {
+  z-index: 100;
+  background: #0006;
+  justify-content: flex-end;
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
+
+.Header-module__D5nTzG__modal {
+  background: #fff;
+  flex-direction: column;
+  gap: 30px;
+  width: 280px;
+  height: 100vh;
+  padding: 30px 20px;
+  display: flex;
+}
+
+.Header-module__D5nTzG__closeBtn {
+  cursor: pointer;
+  background: none;
+  border: none;
+  align-self: flex-end;
+  font-size: 24px;
+}
+
+.Header-module__D5nTzG__mobileNav {
+  flex-direction: column;
+  gap: 20px;
+  display: flex;
+}
+
+.Header-module__D5nTzG__mobileNav a {
+  color: #000;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.Header-module__D5nTzG__nav, .Header-module__D5nTzG__searchBlock {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .Header-module__D5nTzG__header {
+    padding: 24px 20px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .Header-module__D5nTzG__container {
+    gap: 40px;
+  }
+
+  .Header-module__D5nTzG__nav {
+    gap: 32px;
+    display: flex;
+  }
+
+  .Header-module__D5nTzG__nav a {
+    color: #fff;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all .3s;
+  }
+
+  .Header-module__D5nTzG__nav a:hover {
+    color: #ffbc7f;
+  }
+
+  .Header-module__D5nTzG__searchBlock {
+    border: 1px solid #d9d9d9;
+    border-radius: 999px;
+    align-items: center;
+    margin-left: auto;
+    display: flex;
+    overflow: hidden;
+  }
+
+  .Header-module__D5nTzG__input {
+    background-color: #0000;
+    border: none;
+    outline: none;
+    width: 260px;
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
+  .Header-module__D5nTzG__searchBtn {
+    cursor: pointer;
+    background: #6c2d2c;
+    border: none;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 44px;
+    display: flex;
+  }
+
+  .Header-module__D5nTzG__burger, .Header-module__D5nTzG__divider {
+    display: none;
+  }
+}
+
+/*# sourceMappingURL=app_components_Header_Header_module_css_bad6b30c._.single.css.map*/

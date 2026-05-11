@@ -1,0 +1,163 @@
+.footer {
+  background-color: #FFBC7F26;
+  padding: 40px 16px 20px;
+  color: #000000;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 100;
+  margin: 0;
+  line-height: 1.2;
+  color: #6C2D2C;
+  
+}
+
+.logoBlock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  margin-bottom: 22px;
+}
+
+.list a {
+  text-decoration: none;
+  color: #000000;
+  font-size: 14px;
+  transition: 0.3s;
+  font-size: 20px;
+  font-weight: 400;
+
+}
+
+.list a:hover {
+  color: #d4a373;
+}
+
+.socials {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.socials a {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #6C2D2C;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  background-color: #d4a373;
+  transform: translateY(-3px);
+}
+
+.socials img {
+  width: 18px;
+  height: 18px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .title {
+ 
+  }
+
+  .list a {
+   
+  }
+
+  .socials {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1440px) {
+  .footer {
+    padding: 60px 20px 30px;
+  }
+
+  .container {
+    gap: 60px;
+     text-align: left;
+     align-items: flex-start;
+      flex-direction: row;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .list a {
+    font-size: 16px;
+  }
+
+  .socials {
+    gap: 24px; 
+    justify-content: flex-start;
+  }
+
+  .socials a {
+    width: 42px;
+    height: 42px;
+  }
+
+  .socials img {
+    width: 20px;
+    height: 20px;
+  }
+}
