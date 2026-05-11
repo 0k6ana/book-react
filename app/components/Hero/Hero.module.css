@@ -1,0 +1,13 @@
+.hero {
+  height: 500px;
+  background-image: url("/images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 60px;
+}
