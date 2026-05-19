@@ -31,24 +31,22 @@
 .actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
+  margin-left: auto;
+}
+
+.divider {
+  color: #FFFFFF;
+  font-size: 20px;
 }
 
 .cartBtn,
 .burger {
   background: transparent;
   border: none;
-  cursor: pointer;
-  padding: 0;
-
   display: flex;
   align-items: center;
-  justify-content: center;
-}
-
-.divider {
-  color: #6C2D2C;
-  font-size: 20px;
+  cursor: pointer;
 }
 
 .overlay {
@@ -92,8 +90,7 @@
   font-size: 18px;
 }
 
-.nav,
-.searchBlock {
+.nav{
   display: none;
 }
 
@@ -105,12 +102,9 @@
 
 @media (min-width: 1440px) {
   .container {
-    gap: 40px;
-  }
-
-  .nav {
-    display: flex;
-    gap: 32px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
   }
 
   .nav a {
@@ -123,39 +117,21 @@
   .nav a:hover {
     color: #FFBC7F;
   }
-
-  .searchBlock {
+  .nav {
     display: flex;
-    align-items: center;
-    border: 1px solid #d9d9d9;
-    border-radius: 999px;
-    overflow: hidden;
+    gap: 32px;
     margin-left: auto;
   }
 
-  .input {
-    border: none;
-    outline: none;
-    padding: 12px 16px;
-    width: 260px;
-    font-size: 14px;
-    background-color: transparent;
+  .actions {
+    margin-left: 20px;
   }
 
-  .searchBtn {
-    border: none;
-    background: #6C2D2C;
-    width: 48px;
-    height: 44px;
-    cursor: pointer;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .burger,
   .divider {
+    order: -1;
+  }
+
+  .burger {
     display: none;
   }
 }

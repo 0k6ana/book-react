@@ -1,4 +1,69 @@
 /* [project]/app/components/HomeInfo/HomeInfo.module.css [app-client] (css) */
+.HomeInfo-module__MkCZKa__section {
+  background-color: #f5f1ed;
+  padding: 70px 20px;
+}
 
+.HomeInfo-module__MkCZKa__container {
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+}
+
+.HomeInfo-module__MkCZKa__item {
+  text-align: center;
+  position: relative;
+}
+
+.HomeInfo-module__MkCZKa__number {
+  color: #f3ab63;
+  margin-bottom: 10px;
+  font-size: 72px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.HomeInfo-module__MkCZKa__text {
+  color: #111;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.HomeInfo-module__MkCZKa__divider {
+  background-color: #111;
+  width: 2px;
+  height: 90px;
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+@media screen and (max-width: 768px) {
+  .HomeInfo-module__MkCZKa__container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 20px;
+  }
+
+  .HomeInfo-module__MkCZKa__divider {
+    display: none;
+  }
+
+  .HomeInfo-module__MkCZKa__number {
+    font-size: 52px;
+  }
+
+  .HomeInfo-module__MkCZKa__text {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .HomeInfo-module__MkCZKa__container {
+    grid-template-columns: 1fr;
+  }
+}
 
 /*# sourceMappingURL=app_components_HomeInfo_HomeInfo_module_css_bad6b30c._.single.css.map*/

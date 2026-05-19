@@ -1,18 +1,29 @@
 import styles from "./FeedbackCard.module.css";
 
-interface FeedbackCardProps {
+type FeedbackCardProps = {
   text: string;
+  date: string;
   author: string;
-}
+};
 
 export default function FeedbackCard({
   text,
+  date,
   author,
 }: FeedbackCardProps) {
   return (
     <div className={styles.card}>
-      <p>{text}</p>
-      <span>{author}</span>
+      <p className={styles.text}>
+        “{text}”
+      </p>
+
+      <div className={styles.bottom}>
+        <span className={styles.date}>{date}</span>
+
+        <span className={styles.author}>
+          {author}
+        </span>
+      </div>
     </div>
   );
 }

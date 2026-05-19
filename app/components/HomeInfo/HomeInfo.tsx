@@ -1,21 +1,26 @@
-import styles from "./HomeInfo.module.css";
+import styles from "../HomeInfo/HomeInfo.module.css";
 
-export default function HomeInfo() {
+const stats = [
+  { number: "121", text: "Магазин" },
+  { number: "12", text: "Міст" },
+  { number: "3000", text: "Замовлень щодня" },
+  { number: "16", text: "Років" },
+];
+
+export default function StatsSection() {
   return (
-    <section className={styles.info}>
-      <div>
-        <h2>12</h2>
-        <p>Міст</p>
-      </div>
+    <section className={styles.section}>
+      <div className={styles.container}>
+        {stats.map((item, index) => (
+          <div key={index} className={styles.item}>
+            <h2 className={styles.number}>{item.number}</h2>
+            <p className={styles.text}>{item.text}</p>
 
-      <div>
-        <h2>3000</h2>
-        <p>Задоволених людей</p>
-      </div>
-
-      <div>
-        <h2>16</h2>
-        <p>Років</p>
+            {index !== stats.length - 1 && (
+              <span className={styles.divider}></span>
+            )}
+          </div>
+        ))}
       </div>
     </section>
   );

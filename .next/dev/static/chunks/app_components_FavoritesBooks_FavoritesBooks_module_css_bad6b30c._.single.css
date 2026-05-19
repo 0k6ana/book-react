@@ -1,4 +1,176 @@
 /* [project]/app/components/FavoritesBooks/FavoritesBooks.module.css [app-client] (css) */
+.FavoritesBooks-module__kzN24W__section {
+  background-color: #f7f7f7;
+  padding: 100px 20px;
+}
 
+.FavoritesBooks-module__kzN24W__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.FavoritesBooks-module__kzN24W__title {
+  color: #000;
+  margin-bottom: 60px;
+  font-size: 52px;
+  font-weight: 700;
+}
+
+.FavoritesBooks-module__kzN24W__slider {
+  margin-bottom: 50px;
+}
+
+.FavoritesBooks-module__kzN24W__card {
+  background: #fff;
+  border: 1px solid #d8b0a2;
+  padding: 20px;
+  transition: all .3s;
+}
+
+.FavoritesBooks-module__kzN24W__card:hover {
+  transform: translateY(-4px);
+}
+
+.FavoritesBooks-module__kzN24W__image {
+  object-fit: contain;
+  width: 100%;
+  height: 280px;
+  margin-bottom: 20px;
+}
+
+.FavoritesBooks-module__kzN24W__bookTitle {
+  color: #111;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.FavoritesBooks-module__kzN24W__bottom {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.FavoritesBooks-module__kzN24W__price {
+  color: #6f2d2d;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.FavoritesBooks-module__kzN24W__button {
+  cursor: pointer;
+  background-color: #f3ab63;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 28px;
+  font-size: 18px;
+  transition: all .3s;
+}
+
+.FavoritesBooks-module__kzN24W__button:hover {
+  opacity: .8;
+}
+
+.FavoritesBooks-module__kzN24W__moreBtn {
+  cursor: pointer;
+  background-color: #f3ab63;
+  border: none;
+  border-radius: 10px;
+  align-items: center;
+  gap: 14px;
+  margin: 0 auto;
+  padding: 16px 36px;
+  font-size: 22px;
+  display: flex;
+}
+
+.FavoritesBooks-module__kzN24W__arrow {
+  font-size: 28px;
+}
+
+:is(.swiper-button-prev, .swiper-button-next) {
+  color: #f3ab63 !important;
+}
+
+:is(.swiper-button-prev:after, .swiper-button-next:after) {
+  font-size: 26px !important;
+}
+
+@media screen and (max-width: 768px) {
+  .FavoritesBooks-module__kzN24W__title {
+    margin-bottom: 40px;
+    font-size: 38px;
+  }
+
+  .FavoritesBooks-module__kzN24W__moreBtn {
+    padding: 14px 28px;
+    font-size: 18px;
+  }
+}
+
+.FavoritesBooks-module__kzN24W__sliderWrapper {
+  position: relative;
+}
+
+.FavoritesBooks-module__kzN24W__navBtn {
+  z-index: 20;
+  color: #fff;
+  cursor: pointer;
+  background-color: #f3ab63;
+  border: none;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  font-size: 28px;
+  transition: all .3s;
+  display: flex;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.FavoritesBooks-module__kzN24W__navBtn:hover {
+  opacity: .8;
+}
+
+.FavoritesBooks-module__kzN24W__books-prev {
+  left: -80px;
+}
+
+.FavoritesBooks-module__kzN24W__books-next {
+  right: -80px;
+}
+
+@media screen and (max-width: 1400px) {
+  .FavoritesBooks-module__kzN24W__books-prev {
+    left: -20px;
+  }
+
+  .FavoritesBooks-module__kzN24W__books-next {
+    right: -20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .FavoritesBooks-module__kzN24W__navBtn {
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+  }
+
+  .FavoritesBooks-module__kzN24W__books-prev {
+    left: -10px;
+  }
+
+  .FavoritesBooks-module__kzN24W__books-next {
+    right: -10px;
+  }
+}
+
+:is(.swiper-button-prev, .swiper-button-next) {
+  display: none !important;
+}
 
 /*# sourceMappingURL=app_components_FavoritesBooks_FavoritesBooks_module_css_bad6b30c._.single.css.map*/

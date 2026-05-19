@@ -1,22 +1,50 @@
-import { Book } from "@/types/book";
-import styles from "./BookCard.module.css";
+'use client';
 
-interface BookCardProps {
+import styles from './BookCard.module.css';
+
+type Book = {
+  id: number;
+  title: string;
+  price: string;
+  image: string;
+};
+
+type BookCardProps = {
   book: Book;
-}
+  onBuy: (book: Book) => void;
+};
 
-export default function BookCard({ book }: BookCardProps) {
+export default function BookCard({
+  book,
+  onBuy,
+}: BookCardProps) {
   return (
-    <div className={styles.card}>
-      <img src={book.image} alt={book.title} />
+    <div className={styles.bookCard}>
+      <img
+        src={book.image}
+        alt={book.title}
+        className={styles.bookCardImage}
+      />
 
-      <h3>{book.title}</h3>
+      <div className={styles.bookCardContent}>
+        <h3 className={styles.bookCardTitle}>
+          {book.title}
+        </h3>
 
-      <p>{book.author}</p>
+        <div className={styles.bookCardBottom}>
+          <span className={styles.bookCardPrice}>
+            {book.price}
+          </span>
 
-      <span>{book.price} грн</span>
-
-      <button>Купити</button>
+          <button
+            className={styles.bookCardButton}
+            onClick={() => onBuy(book)}
+          >
+            Купити
+          </button>
+        </div>
+      </div>
     </div>
   );
 }
+

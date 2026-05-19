@@ -173,15 +173,12 @@ __turbopack_context__.v({
   "container": "Header-module__D5nTzG__container",
   "divider": "Header-module__D5nTzG__divider",
   "header": "Header-module__D5nTzG__header",
-  "input": "Header-module__D5nTzG__input",
   "logo": "Header-module__D5nTzG__logo",
   "logoBlock": "Header-module__D5nTzG__logoBlock",
   "mobileNav": "Header-module__D5nTzG__mobileNav",
   "modal": "Header-module__D5nTzG__modal",
   "nav": "Header-module__D5nTzG__nav",
   "overlay": "Header-module__D5nTzG__overlay",
-  "searchBlock": "Header-module__D5nTzG__searchBlock",
-  "searchBtn": "Header-module__D5nTzG__searchBtn",
 });
 }),
 "[project]/app/components/Header/Header.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
@@ -207,12 +204,12 @@ var _s = __turbopack_context__.k.signature();
 ;
 function Header() {
     _s();
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(11);
-    if ($[0] !== "1dade94cb4a1b1add5cb09803621a31613052ade761f5c95235dbffaf90796e3") {
-        for(let $i = 0; $i < 11; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(10);
+    if ($[0] !== "0487d7c9da27467b0f2a9d2698e3936821782f8202dc4984807abfffb06ce470") {
+        for(let $i = 0; $i < 10; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "1dade94cb4a1b1add5cb09803621a31613052ade761f5c95235dbffaf90796e3";
+        $[0] = "0487d7c9da27467b0f2a9d2698e3936821782f8202dc4984807abfffb06ce470";
     }
     const [isOpen, setIsOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     let t0;
@@ -250,18 +247,35 @@ function Header() {
     }
     let t1;
     if ($[2] === Symbol.for("react.memo_cache_sentinel")) {
-        t1 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].searchBlock,
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                type: "text",
-                placeholder: "\u041F\u043E\u0448\u0443\u043A \u043A\u043D\u0438\u0433...",
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input
-            }, void 0, false, {
-                fileName: "[project]/app/components/Header/Header.tsx",
-                lineNumber: 26,
-                columnNumber: 46
-            }, this)
-        }, void 0, false, {
+        t1 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].nav,
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                    href: "/",
+                    children: "Головна"
+                }, void 0, false, {
+                    fileName: "[project]/app/components/Header/Header.tsx",
+                    lineNumber: 26,
+                    columnNumber: 38
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                    href: "/catalog",
+                    children: "Каталог товарів"
+                }, void 0, false, {
+                    fileName: "[project]/app/components/Header/Header.tsx",
+                    lineNumber: 26,
+                    columnNumber: 67
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                    href: "/contacts",
+                    children: "Про нас"
+                }, void 0, false, {
+                    fileName: "[project]/app/components/Header/Header.tsx",
+                    lineNumber: 26,
+                    columnNumber: 111
+                }, this)
+            ]
+        }, void 0, true, {
             fileName: "[project]/app/components/Header/Header.tsx",
             lineNumber: 26,
             columnNumber: 10
@@ -271,48 +285,9 @@ function Header() {
         t1 = $[2];
     }
     let t2;
-    if ($[3] === Symbol.for("react.memo_cache_sentinel")) {
-        t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].nav,
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                    href: "/",
-                    children: "Головна"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 33,
-                    columnNumber: 38
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                    href: "/catalog",
-                    children: "Каталог товарів"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 33,
-                    columnNumber: 67
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                    href: "/contacts",
-                    children: "Про нас"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 33,
-                    columnNumber: 111
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 33,
-            columnNumber: 10
-        }, this);
-        $[3] = t2;
-    } else {
-        t2 = $[3];
-    }
     let t3;
-    let t4;
-    if ($[4] === Symbol.for("react.memo_cache_sentinel")) {
-        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+    if ($[3] === Symbol.for("react.memo_cache_sentinel")) {
+        t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].cartBtn,
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                 src: "/icons/basket.svg",
@@ -321,41 +296,40 @@ function Header() {
                 alt: "basket"
             }, void 0, false, {
                 fileName: "[project]/app/components/Header/Header.tsx",
-                lineNumber: 41,
+                lineNumber: 34,
                 columnNumber: 45
             }, this)
         }, void 0, false, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 41,
+            lineNumber: 34,
             columnNumber: 10
         }, this);
-        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].divider,
             children: "|"
         }, void 0, false, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 42,
+            lineNumber: 35,
             columnNumber: 10
         }, this);
+        $[3] = t2;
         $[4] = t3;
-        $[5] = t4;
     } else {
+        t2 = $[3];
         t3 = $[4];
-        t4 = $[5];
     }
-    let t5;
-    if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
-        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+    let t4;
+    if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
+        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].container,
             children: [
                 t0,
                 t1,
-                t2,
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].actions,
                     children: [
+                        t2,
                         t3,
-                        t4,
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].burger,
                             onClick: {
@@ -368,33 +342,33 @@ function Header() {
                                 alt: "burger"
                             }, void 0, false, {
                                 fileName: "[project]/app/components/Header/Header.tsx",
-                                lineNumber: 53,
+                                lineNumber: 46,
                                 columnNumber: 40
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/app/components/Header/Header.tsx",
-                            lineNumber: 51,
-                            columnNumber: 96
+                            lineNumber: 44,
+                            columnNumber: 92
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 51,
-                    columnNumber: 56
+                    lineNumber: 44,
+                    columnNumber: 52
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 51,
+            lineNumber: 44,
             columnNumber: 10
         }, this);
-        $[6] = t5;
+        $[5] = t4;
     } else {
-        t5 = $[6];
+        t4 = $[5];
     }
-    let t6;
-    if ($[7] !== isOpen) {
-        t6 = isOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+    let t5;
+    if ($[6] !== isOpen) {
+        t5 = isOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].overlay,
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].modal,
@@ -407,7 +381,7 @@ function Header() {
                         children: "✕"
                     }, void 0, false, {
                         fileName: "[project]/app/components/Header/Header.tsx",
-                        lineNumber: 60,
+                        lineNumber: 53,
                         columnNumber: 82
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -418,7 +392,7 @@ function Header() {
                                 children: "Головна"
                             }, void 0, false, {
                                 fileName: "[project]/app/components/Header/Header.tsx",
-                                lineNumber: 62,
+                                lineNumber: 55,
                                 columnNumber: 84
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -426,7 +400,7 @@ function Header() {
                                 children: "Каталог товарів"
                             }, void 0, false, {
                                 fileName: "[project]/app/components/Header/Header.tsx",
-                                lineNumber: 62,
+                                lineNumber: 55,
                                 columnNumber: 113
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -434,50 +408,50 @@ function Header() {
                                 children: "Про нас"
                             }, void 0, false, {
                                 fileName: "[project]/app/components/Header/Header.tsx",
-                                lineNumber: 62,
+                                lineNumber: 55,
                                 columnNumber: 157
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/components/Header/Header.tsx",
-                        lineNumber: 62,
+                        lineNumber: 55,
                         columnNumber: 50
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/components/Header/Header.tsx",
-                lineNumber: 60,
+                lineNumber: 53,
                 columnNumber: 52
             }, this)
         }, void 0, false, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 60,
+            lineNumber: 53,
             columnNumber: 20
         }, this);
-        $[7] = isOpen;
-        $[8] = t6;
+        $[6] = isOpen;
+        $[7] = t5;
     } else {
-        t6 = $[8];
+        t5 = $[7];
     }
-    let t7;
-    if ($[9] !== t6) {
-        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
+    let t6;
+    if ($[8] !== t5) {
+        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].header,
             children: [
-                t5,
-                t6
+                t4,
+                t5
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 70,
+            lineNumber: 63,
             columnNumber: 10
         }, this);
+        $[8] = t5;
         $[9] = t6;
-        $[10] = t7;
     } else {
-        t7 = $[10];
+        t6 = $[9];
     }
-    return t7;
+    return t6;
 }
 _s(Header, "+sus0Lb0ewKHdwiUhiTAJFoFyQ0=");
 _c = Header;

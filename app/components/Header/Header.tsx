@@ -24,16 +24,6 @@ export default function Header() {
 
           <h2 className={styles.logo}>Читаріум</h2>
         </div>
-
-         {}
-        <div className={styles.searchBlock}>
-          <input
-            type="text"
-            placeholder="Пошук книг..."
-            className={styles.input}
-          />
-        </div>
-
         {}
         <nav className={styles.nav}>
           <Link href="/">Головна</Link>
@@ -44,6 +34,7 @@ export default function Header() {
         {/* RIGHT */}
         <div className={styles.actions}>
           <button className={styles.cartBtn}>
+
             <Image
               src="/icons/basket.svg"
               width={24}
@@ -51,9 +42,7 @@ export default function Header() {
               alt="basket"
             />
           </button>
-
           <span className={styles.divider}>|</span>
-
           <button
             className={styles.burger}
             onClick={() => setIsOpen(true)}

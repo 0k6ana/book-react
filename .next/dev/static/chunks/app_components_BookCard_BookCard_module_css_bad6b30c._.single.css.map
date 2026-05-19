@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/components/BookCard/BookCard.module.css"],"sourcesContent":[""],"names":[],"mappings":""}}]
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/components/BookCard/BookCard.module.css"],"sourcesContent":[".book-card {\n  width: 160px;\n  border-radius: 16px;\n  overflow: hidden;\n  background: #fff;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);\n  flex-shrink: 0;\n}\n\n.book-card__image {\n  width: 160px;\n  height: 220px;\n  object-fit: cover;\n}\n\n.book-card__content {\n  padding: 10px;\n}\n\n.book-card__title {\n  font-size: 14px;\n  font-weight: 600;\n}\n\n.book-card__price {\n  font-size: 14px;\n}"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;;AAMA;;;;AAIA;;;;;AAKA"}}]
 }

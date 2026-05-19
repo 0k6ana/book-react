@@ -1,0 +1,27 @@
+.book-card {
+  width: 160px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+
+.book-card__image {
+  width: 160px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.book-card__content {
+  padding: 10px;
+}
+
+.book-card__title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.book-card__price {
+  font-size: 14px;
+}
