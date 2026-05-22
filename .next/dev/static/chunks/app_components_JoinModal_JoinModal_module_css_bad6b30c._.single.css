@@ -1,4 +1,59 @@
 /* [project]/app/components/JoinModal/JoinModal.module.css [app-client] (css) */
+.JoinModal-module__7tjarW__overlay {
+  z-index: 1000;
+  background: #00000080;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
 
+.JoinModal-module__7tjarW__modal {
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 812px;
+  padding: 32px;
+  position: relative;
+}
+
+.JoinModal-module__7tjarW__close {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 22px;
+  position: absolute;
+  top: 24px;
+  right: 24px;
+}
+
+.JoinModal-module__7tjarW__title {
+  margin-bottom: 20px;
+  margin-right: 10px;
+  font-size: 28px;
+}
+
+@media screen and (max-width: 768px) {
+  .JoinModal-module__7tjarW__modal {
+    border-radius: 16px;
+    width: calc(100% - 32px);
+    max-width: 812px;
+    height: auto;
+    padding: 20px;
+  }
+
+  .JoinModal-module__7tjarW__close {
+    top: 16px;
+    right: 16px;
+  }
+
+  .JoinModal-module__7tjarW__title {
+    margin-bottom: 16px;
+    font-size: 24px;
+  }
+}
 
 /*# sourceMappingURL=app_components_JoinModal_JoinModal_module_css_bad6b30c._.single.css.map*/

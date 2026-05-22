@@ -161,7 +161,7 @@
   right: -80px;
 }
 
-@media screen and (max-width: 1400px) {
+@media screen and (max-width: 1440px) {
   .prevBtn {
     left: -20px;
   }

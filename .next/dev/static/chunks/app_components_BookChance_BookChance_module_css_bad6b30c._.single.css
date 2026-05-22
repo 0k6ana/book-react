@@ -57,7 +57,7 @@
   color: #c47e38;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1440px) {
   .BookChance-module__Dd_6xa__container {
     flex-direction: column;
   }

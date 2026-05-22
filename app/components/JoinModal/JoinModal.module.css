@@ -7,29 +7,63 @@
   justify-content: center;
   align-items: center;
 
+  padding: 16px;
+
   z-index: 1000;
 }
 
 .modal {
-  width: 600px;
+  width: 100%;
+  max-width: 812px;
+
   background: #fff;
   border-radius: 16px;
+
   padding: 32px;
+
   position: relative;
+
+  box-sizing: border-box;
 }
 
 .close {
   position: absolute;
-  top: 12px;
-  right: 12px;
+  top: 24px;
+  right: 24px;
 
   border: none;
   background: transparent;
   font-size: 22px;
   cursor: pointer;
+
 }
 
 .title {
   font-size: 28px;
   margin-bottom: 20px;
+  margin-right: 10px;
+}
+
+
+@media screen and (max-width: 768px) {
+  .modal {
+    width: calc(100% - 32px);
+    max-width: 812px;
+
+    height: auto;
+
+    border-radius: 16px;
+
+    padding: 20px;
+  }
+
+  .close {
+    top: 16px;
+    right: 16px;
+  }
+
+  .title {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
 }

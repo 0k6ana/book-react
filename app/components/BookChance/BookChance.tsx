@@ -53,7 +53,7 @@ export default function JoinProgramSection() {
 
       </div>
 
-      {/*<JoinModal isOpen={open} onClose={() => setOpen(false)} />*/}
+      {open && <JoinModal isOpen={open} onClose={() => setOpen(false)} />}
     </section>
   );
 }

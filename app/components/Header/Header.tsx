@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import styles from "./Header.module.css"
+import MobileModal from "../MobileModal/MobileModal";
 
 
 export default function Header() {
@@ -57,25 +58,10 @@ export default function Header() {
         </div>
       </div>
 
-      {/* mob menu */}
-      {isOpen && (
-        <div className={styles.overlay}>
-          <div className={styles.modal}>
-            <button
-              className={styles.closeBtn}
-              onClick={() => setIsOpen(false)}
-            >
-              ✕
-            </button>
-
-            <nav className={styles.mobileNav}>
-              <Link href="/">Головна</Link>
-              <Link href="/catalog">Каталог товарів</Link>
-              <Link href="/about">Про нас</Link>
-            </nav>
-          </div>
-        </div>
-      )}
+      <MobileModal
+        isOpen={isOpen}
+        onClose={() => setIsOpen(false)}
+      />
     </header>
   );
 }

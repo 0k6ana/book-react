@@ -1,0 +1,97 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+.menu {
+  width: 350px;
+  height: 100vh;
+  background: #f3dcc7;
+  padding: 32px 24px;
+  position: absolute;
+  right: 0;
+  top: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+
+  color: #ffffff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 20px;
+  margin-bottom: 20px;
+
+  color: #f28c28;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  text-align: center;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  color: #f28c28;
+}
+
+.socials {
+  margin-top: auto;
+  display: flex;
+  gap: 16px;
+
+}
+
+.socials a { 
+  text-decoration: none;
+  font-size: 14px;
+
+  width: 38px;  
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color:  #FB9132;
+  transition: 0.3s;
+
+}
+
+.socials a:hover {
+  background-color: #d4a373;
+  transform: translateY(-3px);
+}
+.socials img {
+  width: 18px;
+  height: 18px;
+}

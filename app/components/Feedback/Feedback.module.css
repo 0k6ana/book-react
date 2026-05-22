@@ -59,14 +59,10 @@
   text-align: center;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1440px) {
   .title {
     font-size: 30px;
     margin-bottom: 40px;
-  }
-
-  .navBtn {
-    display: none;
   }
 
   .moreBtn {

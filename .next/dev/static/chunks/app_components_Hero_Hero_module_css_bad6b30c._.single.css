@@ -54,11 +54,34 @@
 }
 
 .Hero-module__PycF7W__description {
-  width: 519px;
-  margin-bottom: 28px;
-  font-size: 18px;
-  font-weight: 400;
-  line-height: 28px;
+  width: auto;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (max-width: 1440px) {
+  .Hero-module__PycF7W__hero {
+    padding: 40px;
+  }
+
+  .Hero-module__PycF7W__container {
+    padding-left: 40px;
+  }
+
+  .Hero-module__PycF7W__title {
+    margin-bottom: 20px;
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  .Hero-module__PycF7W__description {
+    width: auto;
+    margin-bottom: 28px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+  }
 }
 
 /*# sourceMappingURL=app_components_Hero_Hero_module_css_bad6b30c._.single.css.map*/

@@ -1,7 +1,7 @@
 "use client";
 
 import styles from "./JoinModal.module.css";
-//import JoinForm from "../JoinForm/JoinForm";
+import JoinForm from "../JoinForm/JoinForm";
 
 export default function JoinModal({ isOpen, onClose }) {
   if (!isOpen) return null;
@@ -15,7 +15,7 @@ export default function JoinModal({ isOpen, onClose }) {
         </button>
 
         <h2 className={styles.title}>
-          Заявка на участь
+          Подарувати друге життя книжці
         </h2>
 
         <JoinForm onClose={onClose} />

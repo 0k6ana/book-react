@@ -52,14 +52,10 @@
   display: flex;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1440px) {
   .Feedback-module__0H8Gea__title {
     margin-bottom: 40px;
     font-size: 30px;
-  }
-
-  .Feedback-module__0H8Gea__navBtn {
-    display: none;
   }
 
   .Feedback-module__0H8Gea__moreBtn {

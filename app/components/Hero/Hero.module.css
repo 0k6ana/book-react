@@ -54,9 +54,34 @@
   margin-bottom: 28px;
 }
 .description{
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 20px;
+     width: auto;
+}
+
+@media (max-width: 1440px) {
+  .hero {
+    padding: 40px;
+  }
+
+  .container {
+    padding-left: 40px;
+  }
+
+  .title {
+    font-size: 32px;
+    line-height: 32px;
+    margin-bottom: 20px;
+  }
+
+  .description {
   font-size: 18px;
   font-weight: 400;
   line-height: 28px;
   margin-bottom: 28px;
-  width: 519px;
+    width: auto;
+  }
 }
+
+

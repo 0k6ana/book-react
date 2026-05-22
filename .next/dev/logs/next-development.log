@@ -1,89 +1,215 @@
-[00:00:04.001] Server  LOG     ✓ Ready in 3.1s
-[00:00:07.292] Server  LOG     ○ Compiling / ...
-[00:02:47.452] Server  LOG     ✓ Compiled in 215ms
-[00:03:06.283] Server  LOG     ✓ Compiled in 131ms
-[00:03:06.737] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:03:06.737] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:03:06.737] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:09:22.051] Server  LOG     ✓ Compiled in 107ms
-[00:09:22.724] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:09:22.725] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:09:22.725] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:09:28.201] Server  LOG     ✓ Compiled in 158ms
-[00:09:28.748] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:09:28.748] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:09:28.748] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:09:28.748] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:09:28.748] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:09:28.748] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:09:33.394] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:09:33.394] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:09:33.394] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:09:33.554] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:09:33.554] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:09:33.554] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:20:57.746] Server  LOG     ✓ Compiled in 107ms
-[00:20:58.711] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:20:58.711] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:20:58.711] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:20:58.711] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:20:58.711] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:20:58.711] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:21:00.927] Server  LOG     ✓ Compiled in 51ms
-[00:21:01.742] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:21:01.743] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:21:01.743] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:32:57.744] Server  LOG     ✓ Compiled in 294ms
-[00:32:58.717] Browser ERROR   ./app/components/EditorsChoice/EditorsChoice.tsx:129:1
-Parsing ecmascript source code failed
-  127 |     </section>
-  128 |   );
-> 129 | }
-      | ^
+[00:00:04.632] Server  LOG     ✓ Ready in 3.7s
+[00:00:14.053] Server  LOG     ○ Compiling / ...
+[00:00:17.771] Server  ERROR   ⨯ ./app/components/MobileModal/MobileModal.tsx:5:1
+Module not found: Can't resolve './MobileMenu.module.css'
+  3 | import { useEffect, useState } from "react";
+  4 | import Link from "next/link";
+> 5 | import styles from "./MobileMenu.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | type Props = {
+  8 |   isOpen: boolean;
 
-Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
 
-Import trace:
-  Server Component:
-    ./app/components/EditorsChoice/EditorsChoice.tsx
-    ./app/page.tsx
-[00:33:10.713] Browser ERROR   ./app/components/EditorsChoice/EditorsChoice.tsx:124:1
-Parsing ecmascript source code failed
-  122 |     </section>
-  123 |   );
-> 124 | }
-      | ^
 
-Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+Import traces:
+  Client Component Browser:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
 
-Import trace:
-  Server Component:
-    ./app/components/EditorsChoice/EditorsChoice.tsx
-    ./app/page.tsx
-[00:34:33.771] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:34:33.771] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:34:33.771] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:34:47.295] Server  LOG     ✓ Compiled in 146ms
-[00:34:47.710] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:34:47.710] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:34:47.710] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:34:55.756] Server  LOG     ✓ Compiled in 118ms
-[00:34:56.996] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:34:56.996] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:34:56.996] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:34:56.996] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:34:56.996] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:34:56.996] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:35:17.829] Server  LOG     ✓ Compiled in 54ms
-[00:35:18.713] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:35:18.713] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:35:18.713] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:35:41.855] Server  LOG     ✓ Compiled in 13ms
-[00:35:57.784] Server  LOG     ✓ Compiled in 43ms
-[00:36:22.979] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:36:22.979] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:36:22.979] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:36:22.979] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$2
-[00:36:22.979] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$3
-[00:36:22.979] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. .$4
-[00:37:35.133] Server  LOG     ✓ Compiled in 97ms
+  Client Component SSR:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./app/components/MobileModal/MobileModal.tsx:5:1
+Module not found: Can't resolve './MobileMenu.module.css'
+  3 | import { useEffect, useState } from "react";
+  4 | import Link from "next/link";
+> 5 | import styles from "./MobileMenu.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | type Props = {
+  8 |   isOpen: boolean;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:19.278] Browser ERROR   uncaughtError: Error: ./app/components/MobileModal/MobileModal.tsx:5:1
+Module not found: Can't resolve './MobileMenu.module.css'
+  3 | import { useEffect, useState } from "react";
+  4 | import Link from "next/link";
+> 5 | import styles from "./MobileMenu.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | type Props = {
+  8 |   isOpen: boolean;
+
+
+
+Import traces:
+  Client Component Browser:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:19.594] Browser ERROR   ./app/components/MobileModal/MobileModal.tsx:5:1
+Module not found: Can't resolve './MobileMenu.module.css'
+  3 | import { useEffect, useState } from "react";
+  4 | import Link from "next/link";
+> 5 | import styles from "./MobileMenu.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | type Props = {
+  8 |   isOpen: boolean;
+
+Import traces:
+  Client Component Browser:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.594] Browser ERROR   ./app/components/MobileModal/MobileModal.tsx:5:1
+Module not found: Can't resolve './MobileMenu.module.css'
+  3 | import { useEffect, useState } from "react";
+  4 | import Link from "next/link";
+> 5 | import styles from "./MobileMenu.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | type Props = {
+  8 |   isOpen: boolean;
+
+Import traces:
+  Client Component Browser:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:19.825] Browser ERROR   ./app/components/MobileModal/MobileModal.tsx:5:1
+Module not found: Can't resolve './MobileMenu.module.css'
+  3 | import { useEffect, useState } from "react";
+  4 | import Link from "next/link";
+> 5 | import styles from "./MobileMenu.module.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  6 |
+  7 | type Props = {
+  8 |   isOpen: boolean;
+
+Import traces:
+  Client Component Browser:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Client Component Browser]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/components/MobileModal/MobileModal.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Client Component SSR]
+    ./app/components/Header/Header.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:43.231] Server  LOG     ✓ Compiled in 205ms
+[00:02:07.868] Server  LOG     ✓ Compiled in 543ms
+[00:02:08.747] Browser ERROR   uncaughtError: TypeError: Failed to construct 'Image': Please use the 'new' operator, this DOM object constructor cannot be called as a function.
+[00:02:47.276] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:02:47.281] Server  LOG     ✓ Compiled in 315ms
+[00:02:57.678] Server  LOG     ✓ Compiled in 336ms
+[00:03:49.682] Server  LOG     ✓ Compiled in 137ms
+[00:03:55.573] Server  LOG     ✓ Compiled in 132ms
+[00:05:43.199] Server  LOG     ✓ Compiled in 142ms
+[00:06:54.635] Server  LOG     ✓ Compiled in 15ms
+[00:07:08.145] Server  LOG     ✓ Compiled in 16ms
+[00:07:47.929] Server  LOG     ✓ Compiled in 19ms
+[00:07:59.055] Server  LOG     ✓ Compiled in 35ms
+[00:08:05.286] Server  LOG     ✓ Compiled in 53ms
+[00:10:10.122] Server  LOG     ✓ Compiled in 55ms
+[00:10:12.627] Server  LOG     ✓ Compiled in 70ms
+[00:11:47.874] Server  LOG     ✓ Compiled in 20ms
+[00:12:14.541] Server  LOG     ✓ Compiled in 21ms
+[00:12:23.700] Server  LOG     ✓ Compiled in 25ms
+[00:14:24.772] Server  LOG     ✓ Compiled in 21ms
+[00:14:55.453] Server  LOG     ✓ Compiled in 47ms
+[00:15:48.269] Server  LOG     ✓ Compiled in 14ms
+[00:16:19.632] Server  LOG     ✓ Compiled in 65ms
+[00:16:29.129] Server  LOG     ✓ Compiled in 20ms
+[00:16:39.444] Server  LOG     ✓ Compiled in 24ms
+[00:17:20.831] Server  LOG     ✓ Compiled in 25ms
+[00:17:38.164] Server  LOG     ✓ Compiled in 18ms
+[00:18:58.634] Server  LOG     ✓ Compiled in 32ms
+[00:19:02.856] Server  LOG     ✓ Compiled in 21ms
+[00:19:22.679] Server  LOG     ✓ Compiled in 105ms
+[07:17:33.320] Server  LOG     ✓ Compiled in 488ms
+[07:18:19.658] Server  LOG     ✓ Compiled in 17ms
+[07:19:54.779] Server  LOG     ✓ Compiled in 76ms
+[07:21:24.891] Server  LOG     ✓ Compiled in 17ms
+[07:22:22.626] Server  LOG     ✓ Compiled in 14ms
+[07:22:32.544] Server  LOG     ✓ Compiled in 24ms
+[07:22:40.873] Server  LOG     ✓ Compiled in 34ms
+[07:22:58.885] Server  LOG     ✓ Compiled in 61ms
+[07:23:13.431] Server  LOG     ✓ Compiled in 32ms
+[07:26:50.497] Server  LOG     ✓ Compiled in 114ms
+[07:27:05.619] Server  LOG     ✓ Compiled in 27ms
+[07:31:21.435] Server  LOG     ✓ Compiled in 37ms
+[07:32:01.682] Server  LOG     ✓ Compiled in 717ms
+[07:32:15.486] Server  LOG     ✓ Compiled in 38ms
+[07:32:26.821] Server  LOG     ✓ Compiled in 21ms
+[07:33:48.983] Server  LOG     ✓ Compiled in 51ms
+[07:33:59.615] Server  LOG     ✓ Compiled in 38ms
+[07:35:05.919] Server  LOG     ✓ Compiled in 59ms
+[07:35:20.153] Server  LOG     ✓ Compiled in 34ms
+[07:36:48.140] Server  LOG     ✓ Compiled in 67ms
+[07:37:01.096] Server  LOG     ✓ Compiled in 34ms
+[07:37:46.374] Server  LOG     ✓ Compiled in 22ms
+[07:38:18.712] Server  LOG     ✓ Compiled in 30ms
+[07:40:19.684] Server  LOG     ✓ Compiled in 18ms
+[07:40:27.789] Server  LOG     ✓ Compiled in 19ms
+[07:41:56.895] Server  LOG     ✓ Compiled in 18ms
