@@ -1,16 +1,33 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import Link from "next/link";
-import styles from "./MobileModal.module.css";
 import Image from "next/image";
+
+import styles from "./MobileModal.module.css";
 
 type Props = {
   isOpen: boolean;
   onClose: () => void;
+
+  links: {
+    href: string;
+    label: string;
+  }[];
+
+  socials: {
+    href: string;
+    icon: string;
+    alt: string;
+  }[];
 };
 
-export default function MobileModal({ isOpen, onClose }: Props) {
+export default function MobileModal({
+  isOpen,
+  onClose,
+  links,
+  socials,
+}: Props) {
   useEffect(() => {
     const handleEsc = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -21,7 +38,10 @@ export default function MobileModal({ isOpen, onClose }: Props) {
     document.addEventListener("keydown", handleEsc);
 
     return () => {
-      document.removeEventListener("keydown", handleEsc);
+      document.removeEventListener(
+        "keydown",
+        handleEsc
+      );
     };
   }, [onClose]);
 
@@ -30,61 +50,56 @@ export default function MobileModal({ isOpen, onClose }: Props) {
   return (
     <div className={styles.overlay}>
       <div className={styles.menu}>
-        <button className={styles.closeBtn} onClick={onClose}>
+
+        <button
+          className={styles.closeBtn}
+          onClick={onClose}
+        >
           ✕
         </button>
 
         <div className={styles.logo}>
-            <Image
-              src="/icons/logo.svg"
-              width={35}
-              height={30}
-              alt="logo"
-            />
-            <h2 className={styles.logo}>Читаріум</h2>
+          <Image
+            src="/icons/logo.svg"
+            width={35}
+            height={30}
+            alt="logo"
+          />
+
+          <h2 className={styles.logo}>
+            Читаріум
+          </h2>
         </div>
 
         <nav className={styles.nav}>
-          <Link href="/" onClick={onClose}>
-            Головна
-          </Link>
-
-          <Link href="/catalog" onClick={onClose}>
-            Каталог товарів
-          </Link>
-
-          <Link href="/about" onClick={onClose}>
-            Про нас
-          </Link>
+          {links.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              onClick={onClose}
+            >
+              {link.label}
+            </Link>
+          ))}
         </nav>
+
         <div className={styles.socials}>
-            <a href="https://instagram.com" target="_blank">
+          {socials.map((social) => (
+            <a
+              key={social.alt}
+              href={social.href}
+              target="_blank"
+            >
               <Image
-                src="/icons/inst.svg"
+                src={social.icon}
                 width={20}
                 height={20}
-                alt="instagram"
+                alt={social.alt}
               />
             </a>
-
-            <a href="https://t.me" target="_blank">
-              <Image
-                src="/icons/tg.svg"
-                width={20}
-                height={20}
-                alt="telegram"
-              />
-            </a>
-
-            <a href="https://facebook.com" target="_blank">
-              <Image
-                src="/icons/fb.svg"
-                width={20}
-                height={20}
-                alt="facebook"
-              />
-            </a>
+          ))}
         </div>
+
       </div>
     </div>
   );

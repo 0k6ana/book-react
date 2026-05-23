@@ -3,9 +3,15 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import styles from "./Header.module.css"
+
+import styles from "./Header.module.css";
+
 import MobileModal from "../MobileModal/MobileModal";
 
+import {
+  navLinks,
+  socials,
+} from "@/types/navigation";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -14,7 +20,6 @@ export default function Header() {
     <header className={styles.header}>
       <div className={styles.container}>
 
-        {}
         <div className={styles.logoBlock}>
           <Image
             src="/icons/logo.svg"
@@ -25,17 +30,20 @@ export default function Header() {
 
           <h2 className={styles.logo}>Читаріум</h2>
         </div>
-        {}
+
         <nav className={styles.nav}>
-          <Link href="/">Головна</Link>
-          <Link href="/catalog">Каталог товарів</Link>
-          <Link href="/contacts">Про нас</Link>
+          {navLinks.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+            >
+              {link.label}
+            </Link>
+          ))}
         </nav>
 
-        {/* RIGHT */}
         <div className={styles.actions}>
           <button className={styles.cartBtn}>
-
             <Image
               src="/icons/basket.svg"
               width={24}
@@ -43,7 +51,9 @@ export default function Header() {
               alt="basket"
             />
           </button>
+
           <span className={styles.divider}>|</span>
+
           <button
             className={styles.burger}
             onClick={() => setIsOpen(true)}
@@ -61,6 +71,8 @@ export default function Header() {
       <MobileModal
         isOpen={isOpen}
         onClose={() => setIsOpen(false)}
+        links={navLinks}
+        socials={socials}
       />
     </header>
   );

@@ -31,15 +31,20 @@
 
 .BookChance-module__Dd_6xa__title {
   margin-bottom: 40px;
-  font-size: 32px;
+  font-size: 48px;
   font-weight: 700;
+  line-height: 1.1;
 }
 
 .BookChance-module__Dd_6xa__text {
   color: #444;
-  margin-bottom: 30px;
+  margin-bottom: 40px;
   font-size: 16px;
   line-height: 1.6;
+}
+
+.BookChance-module__Dd_6xa__text p:not(:last-child) {
+  margin-bottom: 24px;
 }
 
 .BookChance-module__Dd_6xa__button {
@@ -47,31 +52,43 @@
   background: #f1b06b;
   border: none;
   border-radius: 8px;
-  width: 248px;
+  justify-content: center;
+  align-items: center;
+  width: 252px;
   height: 48px;
   font-size: 16px;
   font-weight: 500;
+  transition: all .3s;
+  display: flex;
 }
 
-.BookChance-module__Dd_6xa__button :hover {
-  color: #c47e38;
+.BookChance-module__Dd_6xa__button:hover {
+  color: #fff;
+  background: #c47e38;
 }
 
-@media (max-width: 1440px) {
+@media (max-width: 768px) {
   .BookChance-module__Dd_6xa__container {
     flex-direction: column;
+    gap: 32px;
+    padding: 20px 16px;
   }
 
   .BookChance-module__Dd_6xa__image {
     height: auto;
   }
 
-  .BookChance-module__Dd_6xa__button {
-    width: 100%;
+  .BookChance-module__Dd_6xa__title {
+    margin-bottom: 24px;
+    font-size: 32px;
   }
 
-  .BookChance-module__Dd_6xa__title {
-    font-size: 32px;
+  .BookChance-module__Dd_6xa__text {
+    margin-bottom: 24px;
+  }
+
+  .BookChance-module__Dd_6xa__button {
+    width: 100%;
   }
 }
 

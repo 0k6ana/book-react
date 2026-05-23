@@ -25,6 +25,7 @@ __turbopack_context__.v({
 
 __turbopack_context__.v({
   "button": "JoinForm-module__Z5zX0q__button",
+  "error": "JoinForm-module__Z5zX0q__error",
   "form": "JoinForm-module__Z5zX0q__form",
   "formWrapper": "JoinForm-module__Z5zX0q__formWrapper",
   "grid": "JoinForm-module__Z5zX0q__grid",
@@ -42,347 +43,384 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/compiler-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/formik/dist/formik.esm.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$yup$2f$index$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/yup/index.esm.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/app/components/JoinForm/JoinForm.module.css [app-client] (css module)");
 "use client";
 ;
 ;
 ;
+;
+;
+const validationSchema = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$yup$2f$index$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["object"]().shape({
+    name: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$yup$2f$index$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["string"]().min(2, "Ім’я та прізвище повинні містити щонайменше 2 символи").required("Це поле обов'язкове"),
+    phone: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$yup$2f$index$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["string"]().matches(/^[+]?[0-9\s()-]+$/, "Некоректний номер телефону").required("Це поле обов'язкове"),
+    city: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$yup$2f$index$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["string"]().required("Оберіть місто"),
+    shop: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$yup$2f$index$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["string"]().required("Оберіть магазин"),
+    title: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$yup$2f$index$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["string"]().required("Введіть назву книги"),
+    author: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$yup$2f$index$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["string"]().required("Введіть автора книги")
+});
 function JoinForm() {
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(9);
-    if ($[0] !== "5cf115985994f6a6e95e7fca368bbceef07b4eeafca4d022b8461b7473a02027") {
-        for(let $i = 0; $i < 9; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(2);
+    if ($[0] !== "dc3a73f9e93882690bc6487c2edfc91bc0611284c0765dca5e2480bc10a1ae18") {
+        for(let $i = 0; $i < 2; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "5cf115985994f6a6e95e7fca368bbceef07b4eeafca4d022b8461b7473a02027";
+        $[0] = "dc3a73f9e93882690bc6487c2edfc91bc0611284c0765dca5e2480bc10a1ae18";
     }
     let t0;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
         t0 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                    htmlFor: "name",
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
-                    children: "Ім’я та прізвище"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                    lineNumber: 15,
-                    columnNumber: 45
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                    type: "text",
-                    id: "name",
-                    name: "name",
-                    placeholder: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u0456\u043C\u2019\u044F \u0442\u0430 \u043F\u0440\u0456\u0437\u0432\u0438\u0449\u0435",
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input,
-                    required: true
-                }, void 0, false, {
-                    fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                    lineNumber: 15,
-                    columnNumber: 116
-                }, this)
-            ]
-        }, void 0, true, {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].formWrapper,
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Formik"], {
+                initialValues: {
+                    name: "",
+                    phone: "",
+                    city: "",
+                    shop: "",
+                    title: "",
+                    author: ""
+                },
+                validationSchema: validationSchema,
+                onSubmit: _JoinFormFormikOnSubmit,
+                children: _temp
+            }, void 0, false, {
+                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                lineNumber: 25,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
             fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-            lineNumber: 15,
+            lineNumber: 25,
             columnNumber: 10
         }, this);
         $[1] = t0;
     } else {
         t0 = $[1];
     }
-    let t1;
-    if ($[2] === Symbol.for("react.memo_cache_sentinel")) {
-        t1 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                    htmlFor: "phone",
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
-                    children: "Номер телефону"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                    lineNumber: 22,
-                    columnNumber: 45
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                    type: "tel",
-                    id: "phone",
-                    name: "phone",
-                    placeholder: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u0432\u0430\u0448 \u043D\u043E\u043C\u0435\u0440 \u0442\u0435\u043B\u0435\u0444\u043E\u043D\u0443",
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input,
-                    required: true
-                }, void 0, false, {
-                    fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                    lineNumber: 22,
-                    columnNumber: 115
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-            lineNumber: 22,
-            columnNumber: 10
-        }, this);
-        $[2] = t1;
-    } else {
-        t1 = $[2];
-    }
-    let t2;
-    if ($[3] === Symbol.for("react.memo_cache_sentinel")) {
-        t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-            htmlFor: "city",
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
-            children: "Місто"
-        }, void 0, false, {
-            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-            lineNumber: 29,
-            columnNumber: 10
-        }, this);
-        $[3] = t2;
-    } else {
-        t2 = $[3];
-    }
-    let t3;
-    if ($[4] === Symbol.for("react.memo_cache_sentinel")) {
-        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
-            children: [
-                t2,
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
-                    id: "city",
-                    name: "city",
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input,
-                    required: true,
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                            value: "",
-                            children: "Оберіть ваше місто"
-                        }, void 0, false, {
-                            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                            lineNumber: 36,
-                            columnNumber: 120
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                            value: "\u041A\u0438\u0457\u0432",
-                            children: "Київ"
-                        }, void 0, false, {
-                            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                            lineNumber: 36,
-                            columnNumber: 164
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                            value: "\u041B\u044C\u0432\u0456\u0432",
-                            children: "Львів"
-                        }, void 0, false, {
-                            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                            lineNumber: 36,
-                            columnNumber: 220
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                            value: "\u041E\u0434\u0435\u0441\u0430",
-                            children: "Одеса"
-                        }, void 0, false, {
-                            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                            lineNumber: 36,
-                            columnNumber: 283
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                    lineNumber: 36,
-                    columnNumber: 49
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-            lineNumber: 36,
-            columnNumber: 10
-        }, this);
-        $[4] = t3;
-    } else {
-        t3 = $[4];
-    }
-    let t4;
-    if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
-        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-            htmlFor: "shop",
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
-            children: "Магазин"
-        }, void 0, false, {
-            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-            lineNumber: 43,
-            columnNumber: 10
-        }, this);
-        $[5] = t4;
-    } else {
-        t4 = $[5];
-    }
-    let t5;
-    if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
-        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
-            children: [
-                t4,
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
-                    id: "shop",
-                    name: "shop",
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input,
-                    required: true,
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                            value: "",
-                            children: "Оберіть магазин"
-                        }, void 0, false, {
-                            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                            lineNumber: 50,
-                            columnNumber: 120
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                            value: "\u041A\u043D\u0438\u0433\u0430\u0440\u043D\u044F 1",
-                            children: "Книгарня 1"
-                        }, void 0, false, {
-                            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                            lineNumber: 50,
-                            columnNumber: 161
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                            value: "\u041A\u043D\u0438\u0433\u0430\u0440\u043D\u044F 2",
-                            children: "Книгарня 2"
-                        }, void 0, false, {
-                            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                            lineNumber: 50,
-                            columnNumber: 249
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                    lineNumber: 50,
-                    columnNumber: 49
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-            lineNumber: 50,
-            columnNumber: 10
-        }, this);
-        $[6] = t5;
-    } else {
-        t5 = $[6];
-    }
-    let t6;
-    if ($[7] === Symbol.for("react.memo_cache_sentinel")) {
-        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                    htmlFor: "title",
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
-                    children: "Назва"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                    lineNumber: 57,
-                    columnNumber: 45
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                    type: "text",
-                    id: "title",
-                    name: "title",
-                    placeholder: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u043D\u0430\u0437\u0432\u0443 \u043A\u043D\u0438\u0433\u0438",
-                    className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input,
-                    required: true
-                }, void 0, false, {
-                    fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                    lineNumber: 57,
-                    columnNumber: 106
-                }, this)
-            ]
-        }, void 0, true, {
-            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-            lineNumber: 57,
-            columnNumber: 10
-        }, this);
-        $[7] = t6;
-    } else {
-        t6 = $[7];
-    }
-    let t7;
-    if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
-        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].formWrapper,
-            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].form,
+    return t0;
+}
+_c = JoinForm;
+function _temp() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Form"], {
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].form,
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].grid,
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].grid,
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
                         children: [
-                            t0,
-                            t1,
-                            t3,
-                            t5,
-                            t6,
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                        htmlFor: "author",
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
-                                        children: "Автор"
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                                        lineNumber: 64,
-                                        columnNumber: 160
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                        type: "text",
-                                        id: "author",
-                                        name: "author",
-                                        placeholder: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u0430\u0432\u0442\u043E\u0440\u0430 \u043A\u043D\u0438\u0433\u0438",
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input,
-                                        required: true
-                                    }, void 0, false, {
-                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                                        lineNumber: 64,
-                                        columnNumber: 222
-                                    }, this)
-                                ]
-                            }, void 0, true, {
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                htmlFor: "name",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
+                                children: "Ім’я та прізвище"
+                            }, void 0, false, {
                                 fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                                lineNumber: 64,
-                                columnNumber: 125
+                                lineNumber: 40,
+                                columnNumber: 104
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Field"], {
+                                type: "text",
+                                id: "name",
+                                name: "name",
+                                placeholder: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u0456\u043C\u2019\u044F \u0442\u0430 \u043F\u0440\u0456\u0437\u0432\u0438\u0449\u0435",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 175
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ErrorMessage"], {
+                                name: "name",
+                                component: "p",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].error
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 389
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                        lineNumber: 64,
-                        columnNumber: 76
+                        lineNumber: 40,
+                        columnNumber: 69
                     }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                        type: "submit",
-                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].button,
-                        children: "Надіслати заявку"
-                    }, void 0, false, {
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                htmlFor: "phone",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
+                                children: "Номер телефону"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 497
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Field"], {
+                                type: "tel",
+                                id: "phone",
+                                name: "phone",
+                                placeholder: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u0432\u0430\u0448 \u043D\u043E\u043C\u0435\u0440 \u0442\u0435\u043B\u0435\u0444\u043E\u043D\u0443",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 567
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ErrorMessage"], {
+                                name: "phone",
+                                component: "p",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].error
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 794
+                            }, this)
+                        ]
+                    }, void 0, true, {
                         fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                        lineNumber: 64,
-                        columnNumber: 449
+                        lineNumber: 40,
+                        columnNumber: 462
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                htmlFor: "city",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
+                                children: "Місто"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 903
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Field"], {
+                                as: "select",
+                                id: "city",
+                                name: "city",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "",
+                                        children: "Оберіть ваше місто"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                        lineNumber: 40,
+                                        columnNumber: 1029
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "\u041A\u0438\u0457\u0432",
+                                        children: "Київ"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                        lineNumber: 40,
+                                        columnNumber: 1073
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "\u041B\u044C\u0432\u0456\u0432",
+                                        children: "Львів"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                        lineNumber: 40,
+                                        columnNumber: 1129
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "\u041E\u0434\u0435\u0441\u0430",
+                                        children: "Одеса"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                        lineNumber: 40,
+                                        columnNumber: 1192
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 963
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ErrorMessage"], {
+                                name: "city",
+                                component: "p",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].error
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 1263
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                        lineNumber: 40,
+                        columnNumber: 868
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                htmlFor: "shop",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
+                                children: "Магазин"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 1371
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Field"], {
+                                as: "select",
+                                id: "shop",
+                                name: "shop",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "",
+                                        children: "Оберіть магазин"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                        lineNumber: 40,
+                                        columnNumber: 1499
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "\u041A\u043D\u0438\u0433\u0430\u0440\u043D\u044F 1",
+                                        children: "Книгарня 1"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                        lineNumber: 40,
+                                        columnNumber: 1540
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                        value: "\u041A\u043D\u0438\u0433\u0430\u0440\u043D\u044F 2",
+                                        children: "Книгарня 2"
+                                    }, void 0, false, {
+                                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                        lineNumber: 40,
+                                        columnNumber: 1628
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 1433
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ErrorMessage"], {
+                                name: "shop",
+                                component: "p",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].error
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 1724
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                        lineNumber: 40,
+                        columnNumber: 1336
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                htmlFor: "title",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
+                                children: "Назва"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 1832
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Field"], {
+                                type: "text",
+                                id: "title",
+                                name: "title",
+                                placeholder: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u043D\u0430\u0437\u0432\u0443 \u043A\u043D\u0438\u0433\u0438",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 1893
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ErrorMessage"], {
+                                name: "title",
+                                component: "p",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].error
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 2084
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                        lineNumber: 40,
+                        columnNumber: 1797
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].inputGroup,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                htmlFor: "author",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].label,
+                                children: "Автор"
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 2193
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Field"], {
+                                type: "text",
+                                id: "author",
+                                name: "author",
+                                placeholder: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u0430\u0432\u0442\u043E\u0440\u0430 \u043A\u043D\u0438\u0433\u0438",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].input
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 2255
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$formik$2f$dist$2f$formik$2e$esm$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ErrorMessage"], {
+                                name: "author",
+                                component: "p",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].error
+                            }, void 0, false, {
+                                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                                lineNumber: 40,
+                                columnNumber: 2454
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                        lineNumber: 40,
+                        columnNumber: 2158
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-                lineNumber: 64,
-                columnNumber: 46
+                lineNumber: 40,
+                columnNumber: 40
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                type: "submit",
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinForm$2f$JoinForm$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].button,
+                children: "Надіслати заявку"
+            }, void 0, false, {
+                fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+                lineNumber: 40,
+                columnNumber: 2535
             }, this)
-        }, void 0, false, {
-            fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
-            lineNumber: 64,
-            columnNumber: 10
-        }, this);
-        $[8] = t7;
-    } else {
-        t7 = $[8];
-    }
-    return t7;
+        ]
+    }, void 0, true, {
+        fileName: "[project]/app/components/JoinForm/JoinForm.jsx",
+        lineNumber: 40,
+        columnNumber: 10
+    }, this);
 }
-_c = JoinForm;
+function _JoinFormFormikOnSubmit(values, t0) {
+    const { resetForm } = t0;
+    console.log(values);
+    resetForm();
+}
 var _c;
 __turbopack_context__.k.register(_c, "JoinForm");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
@@ -533,12 +571,12 @@ var _s = __turbopack_context__.k.signature();
 ;
 function JoinProgramSection() {
     _s();
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(9);
-    if ($[0] !== "22c6f15f3666b1089a91903989ea69516a8802a17b03834d135708143c7cdd37") {
-        for(let $i = 0; $i < 9; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(11);
+    if ($[0] !== "49471f18918f36897786f82e1404ec67f4da1ead9abaceae3b39aa73ad5dd31f") {
+        for(let $i = 0; $i < 11; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "22c6f15f3666b1089a91903989ea69516a8802a17b03834d135708143c7cdd37";
+        $[0] = "49471f18918f36897786f82e1404ec67f4da1ead9abaceae3b39aa73ad5dd31f";
     }
     const [open, setOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     let t0;
@@ -565,32 +603,54 @@ function JoinProgramSection() {
     }
     let t1;
     let t2;
+    let t3;
+    let t4;
     if ($[2] === Symbol.for("react.memo_cache_sentinel")) {
         t1 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].title,
             children: "Ми даємо книгам шанс на нову історію"
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 27,
+            lineNumber: 29,
             columnNumber: 10
         }, this);
         t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].text,
-            children: "Замість того, щоб опинитись у смітті, вони проходять свій другий шлях — до рук тих, хто справді любить читати. Кожна книга, яку ми приймаємо, — це частинка чиїхось спогадів, емоцій і натхнення. Тепер вона може надихнути когось іншого. Ми віримо, що турбота про планету починається з простих речей — таких, як друге життя для книжок. Бо справжня цінність не зникає, вона просто знаходить нового читача. Приєднуйтесь до нашої програми та дайте книгам шанс на нову історію — натисніть кнопку нижче та станьте частиною змін!"
+            children: "Замість того, щоб опинитись у смітті, вони проходять свій другий шлях — до рук тих, хто справді любить читати. Кожна книга, яку ми приймаємо, — це частинка чиїхось спогадів, емоцій і натхнення. Тепер вона може надихнути когось іншого."
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 28,
+            lineNumber: 30,
+            columnNumber: 10
+        }, this);
+        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].text,
+            children: "Ми віримо, що турбота про планету починається з простих речей — таких, як друге життя для книжок. Бо справжня цінність не зникає, вона просто знаходить нового читача."
+        }, void 0, false, {
+            fileName: "[project]/app/components/BookChance/BookChance.tsx",
+            lineNumber: 31,
+            columnNumber: 10
+        }, this);
+        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].text,
+            children: "Приєднуйтесь до нашої програми та дайте книгам шанс на нову історію — натисніть кнопку нижче та станьте частиною змін!"
+        }, void 0, false, {
+            fileName: "[project]/app/components/BookChance/BookChance.tsx",
+            lineNumber: 32,
             columnNumber: 10
         }, this);
         $[2] = t1;
         $[3] = t2;
+        $[4] = t3;
+        $[5] = t4;
     } else {
         t1 = $[2];
         t2 = $[3];
+        t3 = $[4];
+        t4 = $[5];
     }
-    let t3;
-    if ($[4] === Symbol.for("react.memo_cache_sentinel")) {
-        t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+    let t5;
+    if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
+        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].container,
             children: [
                 t0,
@@ -599,6 +659,8 @@ function JoinProgramSection() {
                     children: [
                         t1,
                         t2,
+                        t3,
+                        t4,
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].button,
                             onClick: {
@@ -607,61 +669,61 @@ function JoinProgramSection() {
                             children: "Долучитися до програми"
                         }, void 0, false, {
                             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                            lineNumber: 37,
-                            columnNumber: 86
+                            lineNumber: 45,
+                            columnNumber: 94
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                    lineNumber: 37,
+                    lineNumber: 45,
                     columnNumber: 48
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 37,
+            lineNumber: 45,
             columnNumber: 10
         }, this);
-        $[4] = t3;
+        $[6] = t5;
     } else {
-        t3 = $[4];
+        t5 = $[6];
     }
-    let t4;
-    if ($[5] !== open) {
-        t4 = open && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinModal$2f$JoinModal$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+    let t6;
+    if ($[7] !== open) {
+        t6 = open && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinModal$2f$JoinModal$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
             isOpen: open,
             onClose: {
                 "JoinProgramSection[<JoinModal>.onClose]": ()=>setOpen(false)
             }["JoinProgramSection[<JoinModal>.onClose]"]
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 46,
+            lineNumber: 54,
             columnNumber: 18
         }, this);
-        $[5] = open;
-        $[6] = t4;
+        $[7] = open;
+        $[8] = t6;
     } else {
-        t4 = $[6];
+        t6 = $[8];
     }
-    let t5;
-    if ($[7] !== t4) {
-        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+    let t7;
+    if ($[9] !== t6) {
+        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].section,
             children: [
-                t3,
-                t4
+                t5,
+                t6
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 56,
+            lineNumber: 64,
             columnNumber: 10
         }, this);
-        $[7] = t4;
-        $[8] = t5;
+        $[9] = t6;
+        $[10] = t7;
     } else {
-        t5 = $[8];
+        t7 = $[10];
     }
-    return t5;
+    return t7;
 }
 _s(JoinProgramSection, "xG1TONbKtDWtdOTrXaTAsNhPg/Q=");
 _c = JoinProgramSection;
@@ -1307,6 +1369,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/image.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/app/components/Header/Header.module.css [app-client] (css module)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$MobileModal$2f$MobileModal$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/components/MobileModal/MobileModal.tsx [app-client] (ecmascript)");
+(()=>{
+    const e = new Error("Cannot find module '@/constants/navigation'");
+    e.code = 'MODULE_NOT_FOUND';
+    throw e;
+})();
 ;
 var _s = __turbopack_context__.k.signature();
 "use client";
@@ -1316,14 +1383,15 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
+;
 function Header() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(9);
-    if ($[0] !== "bd91fef337264414628b635d1292c5289dc99d011489c0d3baaef6d40ca4432e") {
+    if ($[0] !== "d79421db6a47a0d2a6a6d9a8c2121c17a1422715e58af3a38e603dc25fde377c") {
         for(let $i = 0; $i < 9; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "bd91fef337264414628b635d1292c5289dc99d011489c0d3baaef6d40ca4432e";
+        $[0] = "d79421db6a47a0d2a6a6d9a8c2121c17a1422715e58af3a38e603dc25fde377c";
     }
     const [isOpen, setIsOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     let t0;
@@ -1338,7 +1406,7 @@ function Header() {
                     alt: "logo"
                 }, void 0, false, {
                     fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 20,
+                    lineNumber: 21,
                     columnNumber: 44
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -1346,13 +1414,13 @@ function Header() {
                     children: "Читаріум"
                 }, void 0, false, {
                     fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 20,
+                    lineNumber: 21,
                     columnNumber: 109
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 20,
+            lineNumber: 21,
             columnNumber: 10
         }, this);
         $[1] = t0;
@@ -1363,35 +1431,10 @@ function Header() {
     if ($[2] === Symbol.for("react.memo_cache_sentinel")) {
         t1 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$Header$2f$Header$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].nav,
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                    href: "/",
-                    children: "Головна"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 27,
-                    columnNumber: 38
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                    href: "/catalog",
-                    children: "Каталог товарів"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 27,
-                    columnNumber: 67
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                    href: "/contacts",
-                    children: "Про нас"
-                }, void 0, false, {
-                    fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 27,
-                    columnNumber: 111
-                }, this)
-            ]
-        }, void 0, true, {
+            children: navLinks.map(_HeaderNavLinksMap)
+        }, void 0, false, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 27,
+            lineNumber: 28,
             columnNumber: 10
         }, this);
         $[2] = t1;
@@ -1410,12 +1453,12 @@ function Header() {
                 alt: "basket"
             }, void 0, false, {
                 fileName: "[project]/app/components/Header/Header.tsx",
-                lineNumber: 35,
+                lineNumber: 36,
                 columnNumber: 45
             }, this)
         }, void 0, false, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 35,
+            lineNumber: 36,
             columnNumber: 10
         }, this);
         t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1423,7 +1466,7 @@ function Header() {
             children: "|"
         }, void 0, false, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 36,
+            lineNumber: 37,
             columnNumber: 10
         }, this);
         $[3] = t2;
@@ -1456,24 +1499,24 @@ function Header() {
                                 alt: "burger"
                             }, void 0, false, {
                                 fileName: "[project]/app/components/Header/Header.tsx",
-                                lineNumber: 47,
+                                lineNumber: 48,
                                 columnNumber: 40
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/app/components/Header/Header.tsx",
-                            lineNumber: 45,
+                            lineNumber: 46,
                             columnNumber: 92
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 45,
+                    lineNumber: 46,
                     columnNumber: 52
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 45,
+            lineNumber: 46,
             columnNumber: 10
         }, this);
         $[5] = t4;
@@ -1497,16 +1540,18 @@ function Header() {
                 t4,
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$MobileModal$2f$MobileModal$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                     isOpen: isOpen,
-                    onClose: t5
+                    onClose: t5,
+                    links: navLinks,
+                    socials: socials
                 }, void 0, false, {
                     fileName: "[project]/app/components/Header/Header.tsx",
-                    lineNumber: 63,
+                    lineNumber: 64,
                     columnNumber: 48
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/Header/Header.tsx",
-            lineNumber: 63,
+            lineNumber: 64,
             columnNumber: 10
         }, this);
         $[7] = isOpen;
@@ -1518,6 +1563,16 @@ function Header() {
 }
 _s(Header, "+sus0Lb0ewKHdwiUhiTAJFoFyQ0=");
 _c = Header;
+function _HeaderNavLinksMap(link) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+        href: link.href,
+        children: link.label
+    }, link.href, false, {
+        fileName: "[project]/app/components/Header/Header.tsx",
+        lineNumber: 73,
+        columnNumber: 10
+    }, this);
+}
 var _c;
 __turbopack_context__.k.register(_c, "Header");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
