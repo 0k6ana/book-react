@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/components/Catalog/Catalog.module.css"],"sourcesContent":[".container {\n  width: 100%;\n  max-width: 1280px;\n\n  margin: 0 auto;\n  padding: 0 20px;\n}\n\n.booksSection {\n  padding: 60px 0;\n}\n\n.booksGrid {\n  display: grid;\n\n  grid-template-columns: repeat(2, 1fr);\n\n  gap: 20px;\n}\n\n.card {\n  background: white;\n\n  border: 1px solid #d8d8d8;\n\n  padding: 16px;\n}\n\n.bookImage {\n  width: 100%;\n\n  margin-bottom: 16px;\n}\n\n.bookTitle {\n  font-size: 18px;\n  font-weight: 700;\n\n  margin-bottom: 16px;\n}\n\n.bottom {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n\n.price {\n  font-weight: 700;\n}\n\n.button {\n  border: none;\n\n  background: #f2b36d;\n\n  padding: 10px 18px;\n\n  border-radius: 6px;\n\n  cursor: pointer;\n}\n\n.button:hover {\n  opacity: 0.8;\n}\n\n@media screen and (min-width: 768px) {\n  .booksGrid {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n\n@media screen and (min-width: 1280px) {\n  .booksGrid {\n    grid-template-columns: repeat(4, 1fr);\n  }\n}"],"names":[],"mappings":"AAAA;;;;;;;AAQA;;;;AAIA;;;;;;AAQA;;;;;;AAQA;;;;;AAMA;;;;;;AAOA;;;;;;AAMA;;;;AAIA;;;;;;;;AAYA;;;;AAIA;EACE;;;;;AAKF;EACE"}}]
+}

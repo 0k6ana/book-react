@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/oksana/Desktop/projects/book-react/app/catalog/page.tsx"],"sourcesContent":["//саtalog page\n\nexport default function CatalogPage() {\n  return (\n    <main>\n      <h1>Каталог книг</h1>\n\n    </main>\n  );\n}"],"names":[],"mappings":"AAAA,cAAc;;;;;;;AAEC,SAAS;IACtB,qBACE,8OAAC;kBACC,cAAA,8OAAC;sBAAG;;;;;;;;;;;AAIV"}}]
-}

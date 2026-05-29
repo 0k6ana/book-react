@@ -1,0 +1,65 @@
+/* [project]/app/components/AboutQuestion/AboutQuestion.module.css [app-client] (css) */
+.AboutQuestion-module__cG59fW__faqSection {
+  background-color: #f3f0eb;
+  padding: 40px 20px;
+}
+
+.AboutQuestion-module__cG59fW__title {
+  margin-bottom: 60px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.AboutQuestion-module__cG59fW__list {
+  flex-direction: column;
+  gap: 20px;
+  display: flex;
+}
+
+.AboutQuestion-module__cG59fW__item {
+  background-color: #fff;
+  border-bottom: 1px solid #6c2d2c;
+  transition: all .3s;
+}
+
+.AboutQuestion-module__cG59fW__active {
+  border: 2px solid #2196f3;
+}
+
+.AboutQuestion-module__cG59fW__question {
+  cursor: pointer;
+  text-align: left;
+  background: none;
+  border: none;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 36px;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+}
+
+.AboutQuestion-module__cG59fW__icon {
+  font-size: 30px;
+  font-weight: 100;
+}
+
+.AboutQuestion-module__cG59fW__answer {
+  color: #7a7a7a;
+  padding: 0 24px 24px;
+  line-height: 1.6;
+}
+
+@media screen and (min-width: 1280px) {
+  .AboutQuestion-module__cG59fW__faqSection {
+    padding: 80px 160px;
+  }
+
+  .AboutQuestion-module__cG59fW__title {
+    margin-bottom: 60px;
+    font-size: 32px;
+  }
+}
+
+/*# sourceMappingURL=app_components_AboutQuestion_AboutQuestion_module_css_bad6b30c._.single.css.map*/

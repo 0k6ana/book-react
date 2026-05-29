@@ -563,7 +563,6 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookCha
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinModal$2f$JoinModal$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/components/JoinModal/JoinModal.jsx [app-client] (ecmascript)");
 ;
 var _s = __turbopack_context__.k.signature();
-// components/JoinProgramSection/JoinProgramSection.tsx
 "use client";
 ;
 ;
@@ -572,11 +571,11 @@ var _s = __turbopack_context__.k.signature();
 function JoinProgramSection() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(11);
-    if ($[0] !== "49471f18918f36897786f82e1404ec67f4da1ead9abaceae3b39aa73ad5dd31f") {
+    if ($[0] !== "37cff5dc24926e783769242f9bd6cebe19a74f00b5dad8fe89c71983f5309aa4") {
         for(let $i = 0; $i < 11; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "49471f18918f36897786f82e1404ec67f4da1ead9abaceae3b39aa73ad5dd31f";
+        $[0] = "37cff5dc24926e783769242f9bd6cebe19a74f00b5dad8fe89c71983f5309aa4";
     }
     const [open, setOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     let t0;
@@ -589,12 +588,12 @@ function JoinProgramSection() {
                 className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$client$5d$__$28$css__module$29$__["default"].image
             }, void 0, false, {
                 fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                lineNumber: 19,
+                lineNumber: 18,
                 columnNumber: 39
             }, this)
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 19,
+            lineNumber: 18,
             columnNumber: 10
         }, this);
         $[1] = t0;
@@ -611,7 +610,7 @@ function JoinProgramSection() {
             children: "Ми даємо книгам шанс на нову історію"
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 29,
+            lineNumber: 28,
             columnNumber: 10
         }, this);
         t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -619,7 +618,7 @@ function JoinProgramSection() {
             children: "Замість того, щоб опинитись у смітті, вони проходять свій другий шлях — до рук тих, хто справді любить читати. Кожна книга, яку ми приймаємо, — це частинка чиїхось спогадів, емоцій і натхнення. Тепер вона може надихнути когось іншого."
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 30,
+            lineNumber: 29,
             columnNumber: 10
         }, this);
         t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -627,7 +626,7 @@ function JoinProgramSection() {
             children: "Ми віримо, що турбота про планету починається з простих речей — таких, як друге життя для книжок. Бо справжня цінність не зникає, вона просто знаходить нового читача."
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 31,
+            lineNumber: 30,
             columnNumber: 10
         }, this);
         t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -635,7 +634,7 @@ function JoinProgramSection() {
             children: "Приєднуйтесь до нашої програми та дайте книгам шанс на нову історію — натисніть кнопку нижче та станьте частиною змін!"
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 32,
+            lineNumber: 31,
             columnNumber: 10
         }, this);
         $[2] = t1;
@@ -669,19 +668,19 @@ function JoinProgramSection() {
                             children: "Долучитися до програми"
                         }, void 0, false, {
                             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                            lineNumber: 45,
+                            lineNumber: 44,
                             columnNumber: 94
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                    lineNumber: 45,
+                    lineNumber: 44,
                     columnNumber: 48
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 45,
+            lineNumber: 44,
             columnNumber: 10
         }, this);
         $[6] = t5;
@@ -697,7 +696,7 @@ function JoinProgramSection() {
             }["JoinProgramSection[<JoinModal>.onClose]"]
         }, void 0, false, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 54,
+            lineNumber: 53,
             columnNumber: 18
         }, this);
         $[7] = open;
@@ -715,7 +714,7 @@ function JoinProgramSection() {
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-            lineNumber: 64,
+            lineNumber: 63,
             columnNumber: 10
         }, this);
         $[9] = t6;
@@ -921,11 +920,11 @@ const feedbacks = [
 ];
 function HomeFeedback() {
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(5);
-    if ($[0] !== "f17fe8cd4fe98b1d56c83cfe7d288b3b67591921bd7a841cf758e0561574e76d") {
+    if ($[0] !== "adca534f66c984f1cbc9bdcbb65235f39e27f0239c5d97cc010ed736d2878987") {
         for(let $i = 0; $i < 5; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "f17fe8cd4fe98b1d56c83cfe7d288b3b67591921bd7a841cf758e0561574e76d";
+        $[0] = "adca534f66c984f1cbc9bdcbb65235f39e27f0239c5d97cc010ed736d2878987";
     }
     let t0;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {

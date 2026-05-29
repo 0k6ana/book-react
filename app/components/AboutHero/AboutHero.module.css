@@ -1,0 +1,69 @@
+.heroWrapperAbout {
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("/images/hero-bg2.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.heroAbout {
+ min-height: 500px;
+
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 60px;
+
+}
+ 
+.containerAbout{
+ padding-left: 60px;
+}
+
+
+.titleAbout{
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 40px;
+  margin-bottom: 39px;
+}
+.descriptionAbout{
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    margin-bottom: 20px;
+     width: auto;
+}
+
+@media (max-width: 1440px) {
+  .heroAbout {
+    padding: 40px;
+  }
+
+  .containerAbout {
+    padding-left: 40px;
+  }
+
+  .titleAbout {
+    font-size: 32px;
+    line-height: 32px;
+    margin-bottom: 20px;
+  }
+
+  .descriptionAbout {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  margin-bottom: 28px;
+    width: auto;
+  }
+}
+
+

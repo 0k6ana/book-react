@@ -1,0 +1,66 @@
+/* [project]/app/components/AboutNews/AboutNews.module.css [app-client] (css) */
+.AboutNews-module__0Sjz-W__section {
+  background: #f5f5f5;
+  padding: 80px 0;
+}
+
+.AboutNews-module__0Sjz-W__container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+}
+
+.AboutNews-module__0Sjz-W__title {
+  margin-bottom: 60px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.AboutNews-module__0Sjz-W__navBtn {
+  cursor: pointer;
+  z-index: 10;
+  background: #d9d9d9;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: -5px;
+  transform: translateY(-50%);
+}
+
+.AboutNews-module__0Sjz-W__nextBtn {
+  background: #f1b06b;
+  left: auto;
+  right: -5px;
+}
+
+.AboutNews-module__0Sjz-W__moreBtn {
+  cursor: pointer;
+  text-align: center;
+  background: #f1b06b;
+  border: none;
+  border-radius: 8px;
+  justify-content: center;
+  align-items: center;
+  width: 248px;
+  height: 48px;
+  margin: 50px auto 0;
+  display: flex;
+}
+
+@media (max-width: 1440px) {
+  .AboutNews-module__0Sjz-W__title {
+    margin-bottom: 40px;
+    font-size: 30px;
+  }
+
+  .AboutNews-module__0Sjz-W__moreBtn {
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=app_components_AboutNews_AboutNews_module_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,47 @@
+.heroCatalog {
+ min-height: 500px;
+
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 60px;
+
+}
+
+
+.title {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 16px;
+   color: white;
+}
+
+.text {
+  margin-bottom: 30px;
+  max-width: 600px;
+  color: white;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+}
+
+.input {
+  flex: 1;
+  padding: 12px;
+  background-color: transparent;
+  border-radius: 20px;
+
+}
+
+.select {
+  padding: 12px;
+  background-color: transparent;
+   border-radius: 20px;
+}

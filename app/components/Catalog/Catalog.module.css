@@ -1,0 +1,78 @@
+.container {
+  width: 100%;
+  max-width: 1280px;
+
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.booksSection {
+  padding: 60px 0;
+}
+
+.booksGrid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 20px;
+}
+
+.card {
+  background: white;
+
+  border: 1px solid #d8d8d8;
+
+  padding: 16px;
+}
+
+.bookImage {
+  width: 100%;
+
+  margin-bottom: 16px;
+}
+
+.bookTitle {
+  font-size: 18px;
+  font-weight: 700;
+
+  margin-bottom: 16px;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.price {
+  font-weight: 700;
+}
+
+.button {
+  border: none;
+
+  background: #f2b36d;
+
+  padding: 10px 18px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+.button:hover {
+  opacity: 0.8;
+}
+
+@media screen and (min-width: 768px) {
+  .booksGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  .booksGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

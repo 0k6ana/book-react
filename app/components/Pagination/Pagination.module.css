@@ -1,0 +1,46 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 40px;
+
+  list-style: none;
+  padding: 0;
+}
+
+.pageItem {
+  display: flex;
+}
+
+.pageLink {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #6c2d2c;
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.pageLink:hover {
+  background-color: #6c2d2c;
+  color: white;
+}
+
+.active .pageLink {
+  background-color: #6c2d2c;
+  color: white;
+}
+
+.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}

@@ -471,7 +471,6 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/app/components/BookChance/BookChance.module.css [app-ssr] (css module)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinModal$2f$JoinModal$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/components/JoinModal/JoinModal.jsx [app-ssr] (ecmascript)");
-// components/JoinProgramSection/JoinProgramSection.tsx
 "use client";
 ;
 ;
@@ -493,12 +492,12 @@ function JoinProgramSection() {
                             className: __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$BookChance$2f$BookChance$2e$module$2e$css__$5b$app$2d$ssr$5d$__$28$css__module$29$__["default"].image
                         }, void 0, false, {
                             fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                            lineNumber: 17,
+                            lineNumber: 16,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                        lineNumber: 16,
+                        lineNumber: 15,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -509,7 +508,7 @@ function JoinProgramSection() {
                                 children: "Ми даємо книгам шанс на нову історію"
                             }, void 0, false, {
                                 fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                                lineNumber: 26,
+                                lineNumber: 25,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -517,7 +516,7 @@ function JoinProgramSection() {
                                 children: "Замість того, щоб опинитись у смітті, вони проходять свій другий шлях — до рук тих, хто справді любить читати. Кожна книга, яку ми приймаємо, — це частинка чиїхось спогадів, емоцій і натхнення. Тепер вона може надихнути когось іншого."
                             }, void 0, false, {
                                 fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                                lineNumber: 30,
+                                lineNumber: 29,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -525,7 +524,7 @@ function JoinProgramSection() {
                                 children: "Ми віримо, що турбота про планету починається з простих речей — таких, як друге життя для книжок. Бо справжня цінність не зникає, вона просто знаходить нового читача."
                             }, void 0, false, {
                                 fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                                lineNumber: 37,
+                                lineNumber: 36,
                                 columnNumber: 14
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -533,7 +532,7 @@ function JoinProgramSection() {
                                 children: "Приєднуйтесь до нашої програми та дайте книгам шанс на нову історію — натисніть кнопку нижче та станьте частиною змін!"
                             }, void 0, false, {
                                 fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                                lineNumber: 42,
+                                lineNumber: 41,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -542,19 +541,19 @@ function JoinProgramSection() {
                                 children: "Долучитися до програми"
                             }, void 0, false, {
                                 fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                                lineNumber: 48,
+                                lineNumber: 47,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                        lineNumber: 25,
+                        lineNumber: 24,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                lineNumber: 13,
+                lineNumber: 12,
                 columnNumber: 7
             }, this),
             open && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$components$2f$JoinModal$2f$JoinModal$2e$jsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -562,13 +561,13 @@ function JoinProgramSection() {
                 onClose: ()=>setOpen(false)
             }, void 0, false, {
                 fileName: "[project]/app/components/BookChance/BookChance.tsx",
-                lineNumber: 58,
+                lineNumber: 57,
                 columnNumber: 16
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/components/BookChance/BookChance.tsx",
-        lineNumber: 12,
+        lineNumber: 11,
         columnNumber: 5
     }, this);
 }
@@ -710,7 +709,7 @@ function HomeFeedback() {
                     children: "Відгуки клієнтів"
                 }, void 0, false, {
                     fileName: "[project]/app/components/Feedback/Feedback.tsx",
-                    lineNumber: 39,
+                    lineNumber: 38,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$swiper$2f$swiper$2d$react$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Swiper"], {
@@ -738,17 +737,17 @@ function HomeFeedback() {
                                 author: item.author
                             }, void 0, false, {
                                 fileName: "[project]/app/components/Feedback/Feedback.tsx",
-                                lineNumber: 60,
+                                lineNumber: 59,
                                 columnNumber: 15
                             }, this)
                         }, index, false, {
                             fileName: "[project]/app/components/Feedback/Feedback.tsx",
-                            lineNumber: 59,
+                            lineNumber: 58,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/app/components/Feedback/Feedback.tsx",
-                    lineNumber: 41,
+                    lineNumber: 40,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -756,7 +755,7 @@ function HomeFeedback() {
                     children: "←"
                 }, void 0, false, {
                     fileName: "[project]/app/components/Feedback/Feedback.tsx",
-                    lineNumber: 69,
+                    lineNumber: 68,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -764,7 +763,7 @@ function HomeFeedback() {
                     children: "→"
                 }, void 0, false, {
                     fileName: "[project]/app/components/Feedback/Feedback.tsx",
-                    lineNumber: 73,
+                    lineNumber: 72,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -773,18 +772,18 @@ function HomeFeedback() {
                     children: "Перейти до усіх відгуків →"
                 }, void 0, false, {
                     fileName: "[project]/app/components/Feedback/Feedback.tsx",
-                    lineNumber: 79,
+                    lineNumber: 78,
                     columnNumber: 8
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/app/components/Feedback/Feedback.tsx",
-            lineNumber: 38,
+            lineNumber: 37,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/app/components/Feedback/Feedback.tsx",
-        lineNumber: 37,
+        lineNumber: 36,
         columnNumber: 5
     }, this);
 }

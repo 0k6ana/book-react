@@ -1,0 +1,38 @@
+/* [project]/app/components/Pagination/Pagination.module.css [app-client] (css) */
+.Pagination-module__gvw2fW__pagination {
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 40px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.Pagination-module__gvw2fW__pageItem {
+  display: flex;
+}
+
+.Pagination-module__gvw2fW__pageLink {
+  cursor: pointer;
+  border: 1px solid #6c2d2c;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  transition: all .3s;
+  display: flex;
+}
+
+.Pagination-module__gvw2fW__pageLink:hover, .Pagination-module__gvw2fW__active .Pagination-module__gvw2fW__pageLink {
+  color: #fff;
+  background-color: #6c2d2c;
+}
+
+.Pagination-module__gvw2fW__disabled {
+  opacity: .4;
+  pointer-events: none;
+}
+
+/*# sourceMappingURL=app_components_Pagination_Pagination_module_css_bad6b30c._.single.css.map*/

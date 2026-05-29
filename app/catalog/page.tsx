@@ -1,10 +1,18 @@
-//саtalog page
+import CatalogHero from "@/app/components/CatalogHero/CatalogHero";
+import Catalog from "@/app/components/Catalog/Catalog";
+import Header from "../components/Header/Header";
+import styles from "../components/AboutHero/AboutHero.module.css";
+
+
 
 export default function CatalogPage() {
   return (
-    <main>
-      <h1>Каталог книг</h1>
-
-    </main>
+    <>
+      <div className={styles.heroWrapperAbout}>
+        <Header/>
+        <CatalogHero />
+      </div>
+      <Catalog />
+    </>
   );
 }

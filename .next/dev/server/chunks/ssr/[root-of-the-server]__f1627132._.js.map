@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/oksana/Desktop/projects/book-react/app/page.tsx"],"sourcesContent":["export default function HomePage() {\n  return (\n    <>\n      <div className={styles.heroWrapper}>\n        <Header />\n        <Hero />\n      </div>\n\n      <main>\n        <HomeInfo />\n        <FavoritesBooks />\n        <BookChance />\n        <Feedback />\n      </main>\n    </>\n  );\n}"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE;;0BACE,8OAAC;gBAAI,WAAW,OAAO,WAAW;;kCAChC,8OAAC;;;;;kCACD,8OAAC;;;;;;;;;;;0BAGH,8OAAC;;kCACC,8OAAC;;;;;kCACD,8OAAC;;;;;kCACD,8OAAC;;;;;kCACD,8OAAC;;;;;;;;;;;;;AAIT"}}]
-}

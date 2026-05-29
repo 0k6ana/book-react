@@ -1,0 +1,58 @@
+/* [project]/app/components/AboutNewsCard/AboutNewsCard.module.css [app-client] (css) */
+.AboutNewsCard-module__D3gV6a__card {
+  background: #fff;
+  border: 1px solid #d9b4b4;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 240px;
+  padding: 28px;
+  display: flex;
+}
+
+.AboutNewsCard-module__D3gV6a__text {
+  color: #222;
+  white-space: pre-line;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.AboutNewsCard-module__D3gV6a__bottom {
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  display: flex;
+}
+
+.AboutNewsCard-module__D3gV6a__navBtn {
+  cursor: pointer;
+  z-index: 10;
+  background: #d9d9d9;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: -5px;
+  transform: translateY(-50%);
+}
+
+.AboutNewsCard-module__D3gV6a__nextBtn {
+  background: #f1b06b;
+  left: auto;
+  right: -5px;
+}
+
+.AboutNewsCard-module__D3gV6a__date {
+  color: #8b8b8b;
+  font-size: 14px;
+}
+
+.AboutNewsCard-module__D3gV6a__author {
+  color: #111;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/*# sourceMappingURL=app_components_AboutNewsCard_AboutNewsCard_module_css_bad6b30c._.single.css.map*/

@@ -1,0 +1,44 @@
+/* [project]/app/components/CatalogHero/CatalogHero.module.css [app-client] (css) */
+.CatalogHero-module__OHIyuG__heroCatalog {
+  color: #fff;
+  background-position: center;
+  background-size: cover;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 500px;
+  padding: 60px;
+  display: flex;
+}
+
+.CatalogHero-module__OHIyuG__title {
+  color: #fff;
+  margin-bottom: 16px;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.CatalogHero-module__OHIyuG__text {
+  color: #fff;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.CatalogHero-module__OHIyuG__controls {
+  gap: 12px;
+  display: flex;
+}
+
+.CatalogHero-module__OHIyuG__input {
+  background-color: #0000;
+  border-radius: 20px;
+  flex: 1;
+  padding: 12px;
+}
+
+.CatalogHero-module__OHIyuG__select {
+  background-color: #0000;
+  border-radius: 20px;
+  padding: 12px;
+}
+
+/*# sourceMappingURL=app_components_CatalogHero_CatalogHero_module_css_bad6b30c._.single.css.map*/
