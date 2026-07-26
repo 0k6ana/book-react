@@ -1,4 +1,7 @@
 .heroCatalog {
+    background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("/images/hero-bg2.jpg");
  min-height: 500px;
 
   background-size: cover;
@@ -12,7 +15,6 @@
   padding: 60px;
 
 }
-
 
 .title {
   font-size: 40px;

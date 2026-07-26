@@ -1,168 +1,144 @@
-[00:00:03.102] Server  LOG     ✓ Ready in 2.2s
-[00:00:09.333] Server  LOG     ○ Compiling / ...
-[00:00:16.569] Server  ERROR   ⨯ ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-
-
-[00:00:16.725] Browser ERROR   ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-[00:00:18.153] Browser ERROR   ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-[00:00:18.399] Browser ERROR   ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-[00:00:19.198] Browser ERROR   ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-[00:00:19.241] Server  ERROR   ⨯ ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-
-
-[00:00:20.076] Browser ERROR   uncaughtError: Error: ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-
-
-[00:00:20.482] Browser ERROR   ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-[00:00:20.642] Browser ERROR   ./app/components/Catalog/Catalog.tsx:2:10
-Ecmascript file had an error
-  1 | import styles from "./Catalog.module.css";
-> 2 | import { useState } from "react";
-    |          ^^^^^^^^
-  3 | import Pagination from "@/app/components/Pagination/Pagination";
-  4 |
-  5 | const books = [
-
-You're importing a component that needs `useState`. This React Hook only works in a Client Component. To fix, mark the file (or its parent) with the `"use client"` directive.
-
- Learn more: https://nextjs.org/docs/app/api-reference/directives/use-client
-
-Import trace:
-  Server Component:
-    ./app/components/Catalog/Catalog.tsx
-    ./app/catalog/page.tsx
-[00:01:31.395] Server  LOG     ✓ Compiled in 283ms
+[00:00:03.577] Server  LOG     ✓ Ready in 3.1s
+[00:00:04.938] Server  LOG     PROXY: "/admin/login" undefined
+[00:00:07.952] Server  LOG     ○ Compiling /admin/login ...
+[00:00:21.749] Server  LOG     PROXY: "/.well-known/appspecific/com.chrome.devtools.json" undefined
+[00:00:21.777] Server  LOG     PROXY: "/_next/static/chunks/app_1b5da8f2._.css" undefined
+[00:00:21.790] Server  LOG     PROXY: "/_next/static/chunks/app_components_b10f5c6a._.css" undefined
+[00:00:21.801] Server  LOG     PROXY: "/_next/static/chunks/app_admin_login_LoginPage_module_55f6961f.css" undefined
+[00:00:21.813] Server  LOG     PROXY: "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_956a0d3a._.js" undefined
+[00:00:21.974] Server  LOG     PROXY: "/icons/tg.svg" undefined
+[00:00:21.981] Server  LOG     PROXY: "/icons/location.svg" undefined
+[00:00:21.988] Server  LOG     PROXY: "/icons/mail.svg" undefined
+[00:00:21.996] Server  LOG     PROXY: "/icons/inst.svg" undefined
+[00:00:22.141] Server  LOG     PROXY: "/icons/logo.svg" undefined
+[00:00:22.201] Server  LOG     PROXY: "/icons/phone.svg" undefined
+[00:00:22.232] Server  LOG     PROXY: "/icons/fb.svg" undefined
+[00:00:22.234] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js" undefined
+[00:00:22.258] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_9212ccad._.js" undefined
+[00:00:22.261] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_1dd7fb59.js" undefined
+[00:00:22.412] Server  LOG     PROXY: "/_next/static/chunks/app_components_b10f5c6a._.css.map" undefined
+[00:00:22.426] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_compiled_a0e4c7b4._.js" undefined
+[00:00:22.443] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_client_17643121._.js" undefined
+[00:00:22.504] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_f3530cac._.js" undefined
+[00:00:22.514] Server  LOG     PROXY: "/_next/static/chunks/app_1b5da8f2._.css.map" undefined
+[00:00:22.687] Server  LOG     PROXY: "/_next/static/chunks/node_modules_%40swc_helpers_cjs_d80fb378._.js" undefined
+[00:00:22.756] Server  LOG     PROXY: "/_next/static/chunks/_a0ff3932._.js" undefined
+[00:00:22.789] Server  LOG     PROXY: "/_next/static/chunks/app_admin_login_LoginPage_module_55f6961f.css.map" undefined
+[00:00:22.831] Server  LOG     PROXY: "/_next/static/chunks/turbopack-_23a915ee._.js" undefined
+[00:00:22.921] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_be32b49c._.js" undefined
+[00:00:22.943] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_client_components_builtin_global-error_1cf6b850.js" undefined
+[00:00:22.962] Server  LOG     PROXY: "/_next/static/chunks/node_modules_c3dba1e8._.js" undefined
+[00:00:22.964] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_compiled_react-server-dom-turbopack_9212ccad._.js.map" undefined
+[00:00:22.969] Server  LOG     PROXY: "/_next/static/chunks/_bdae5535._.js" undefined
+[00:00:23.161] Server  LOG     PROXY: "/_next/static/chunks/app_layout_tsx_1cf6b850._.js" undefined
+[00:00:23.189] Server  LOG     PROXY: "/_next/static/chunks/node_modules_react-icons_fa_index_mjs_0459ff00._.js" undefined
+[00:00:23.206] Server  LOG     PROXY: "/_next/static/chunks/node_modules_react-icons_lib_844c6c50._.js" undefined
+[00:00:23.224] Server  LOG     PROXY: "/_next/static/chunks/node_modules_%40supabase_auth-js_dist_module_e6c70351._.js" undefined
+[00:00:23.278] Server  LOG     PROXY: "/_next/static/chunks/node_modules_111a5a19._.js" undefined
+[00:00:23.283] Server  LOG     PROXY: "/_next/static/chunks/_58fa81b0._.js" undefined
+[00:00:23.296] Server  LOG     PROXY: "/_next/static/chunks/app_admin_layout_tsx_e34d2af8._.js" undefined
+[00:00:23.300] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_compiled_a0e4c7b4._.js.map" undefined
+[00:00:23.351] Server  LOG     PROXY: "/_next/static/chunks/app_admin_login_c4c92bab._.js" undefined
+[00:00:23.499] Server  LOG     PROXY: "/_next/static/chunks/app_admin_login_page_tsx_206e714d._.js" undefined
+[00:00:23.643] Server  LOG     PROXY: "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js" undefined
+[00:00:23.653] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_f3530cac._.js.map" undefined
+[00:00:23.662] Server  LOG     PROXY: "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c7192189._.js" undefined
+[00:00:23.677] Server  LOG     PROXY: "/_next/static/chunks/node_modules_%40swc_helpers_cjs_d80fb378._.js.map" undefined
+[00:00:23.691] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_client_17643121._.js.map" undefined
+[00:00:23.726] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js.map" undefined
+[00:00:23.729] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_compiled_next-devtools_index_1dd7fb59.js.map" undefined
+[00:00:23.745] Server  LOG     PROXY: "/_next/static/chunks/_23a915ee._.js.map" undefined
+[00:00:24.198] Server  LOG     PROXY: "/_next/static/chunks/node_modules_next_dist_be32b49c._.js.map" undefined
+[00:00:24.270] Server  LOG     PROXY: "/_next/static/chunks/_bdae5535._.js.map" undefined
+[00:00:24.368] Server  LOG     PROXY: "/_next/static/chunks/node_modules_c3dba1e8._.js.map" undefined
+[00:00:24.382] Server  LOG     PROXY: "/_next/static/chunks/node_modules_react-icons_lib_844c6c50._.js.map" undefined
+[00:00:24.388] Server  LOG     PROXY: "/_next/static/chunks/_58fa81b0._.js.map" undefined
+[00:00:24.541] Server  LOG     PROXY: "/_next/static/chunks/node_modules_%40supabase_auth-js_dist_module_e6c70351._.js.map" undefined
+[00:00:24.585] Server  LOG     PROXY: "/_next/static/chunks/app_admin_login_c4c92bab._.js.map" undefined
+[00:00:24.596] Server  LOG     PROXY: "/_next/static/chunks/node_modules_111a5a19._.js.map" undefined
+[00:00:24.992] Server  LOG     PROXY: "/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js.map" undefined
+[00:00:25.455] Server  LOG     PROXY: "/_next/static/chunks/node_modules_react-icons_fa_index_mjs_0459ff00._.js.map" undefined
+[00:03:40.398] Server  LOG     ✓ Compiled in 55ms
+[00:05:49.819] Server  LOG     ✓ Compiled in 195ms
+[00:07:32.406] Browser LOG     Початок входу
+[00:07:32.921] Browser LOG     Після signIn: {"session":{"access_token":"eyJhbGciOiJFUzI1NiIsImtpZCI6Ijc3ODFhYzZjLTNiYWMtNGRjOC1iM2YyLTc4YWUyZGU0ODJjMCIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJodHRwczovL3hxdG9zeGxjdGFncmRobmdsY3NhLnN1cGFiYXNlLmNvL2F1dGgvdjEiLCJzdWIiOiJlZWY2ZmU3Mi0yNGM0LTRiMjQtYjIxMS0xODg1NmQyMTcyNjUiLCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZXhwIjoxNzg1MDYzNjIxLCJpYXQiOjE3ODUwNjAwMjEsImVtYWlsIjoiYWRtaW5AY2h5dGFyaXVtLmNvbSIsInBob25lIjoiIiwiYXBwX21ldGFkYXRhIjp7InByb3ZpZGVyIjoiZW1haWwiLCJwcm92aWRlcnMiOlsiZW1haWwiXX0sInVzZXJfbWV0YWRhdGEiOnsiZW1haWxfdmVyaWZpZWQiOnRydWV9LCJyb2xlIjoiYXV0aGVudGljYXRlZCIsImFhbCI6ImFhbDEiLCJhbXIiOlt7Im1ldGhvZCI6InBhc3N3b3JkIiwidGltZXN0YW1wIjoxNzg1MDYwMDIxfV0sInNlc3Npb25faWQiOiIzNzI5Yjc5NS05NWU3LTRiMjctYmY0YS1iNzcxMDllMjdlYTUiLCJpc19hbm9ueW1vdXMiOmZhbHNlfQ.R_8ZKGdyJqy7QltA37rS2Ys0_AMrokruUNdaDerf6vK-VWQM8H8eeBi7oxm8MhQZjMVDFaBJhiHyGbD392sCHQ","expires_at":1785063621,"expires_in":3600,"refresh_token":"3rbnyxmya6qn","token_type":"bearer","user":{"app_metadata":{"provider":"email","providers":["email"]},"aud":"authenticated","confirmed_at":"2026-07-15T13:19:08.69545Z","created_at":"2026-07-15T13:19:08.667645Z","email":"admin@chytarium.com","email_confirmed_at":"2026-07-15T13:19:08.69545Z","id":"eef6fe72-24c4-4b24-b211-18856d217265","identities":[{"created_at":"2026-07-15T13:19:08.685643Z","email":"admin@chytarium.com","id":"eef6fe72-24c4-4b24-b211-18856d217265","identity_data":"[Object]","identity_id":"26b0abf5-5560-4f7a-af52-b055fa44ac3b","last_sign_in_at":"2026-07-15T13:19:08.685576Z","provider":"email","updated_at":"2026-07-15T13:19:08.685643Z","user_id":"eef6fe72-24c4-4b24-b211-18856d217265"}],"is_anonymous":false,"last_sign_in_at":"2026-07-26T10:00:21.857759571Z","phone":"","role":"authenticated","updated_at":"2026-07-26T10:00:21.873059Z","user_metadata":{"email_verified":true}},"weak_password":null},"user":{"app_metadata":{"provider":"email","providers":["email"]},"aud":"authenticated","confirmed_at":"2026-07-15T13:19:08.69545Z","created_at":"2026-07-15T13:19:08.667645Z","email":"admin@chytarium.com","email_confirmed_at":"2026-07-15T13:19:08.69545Z","id":"eef6fe72-24c4-4b24-b211-18856d217265","identities":[{"created_at":"2026-07-15T13:19:08.685643Z","email":"admin@chytarium.com","id":"eef6fe72-24c4-4b24-b211-18856d217265","identity_data":{"email":"admin@chytarium.com","email_verified":false,"phone_verified":false,"sub":"eef6fe72-24c4-4b24-b211-18856d217265"},"identity_id":"26b0abf5-5560-4f7a-af52-b055fa44ac3b","last_sign_in_at":"2026-07-15T13:19:08.685576Z","provider":"email","updated_at":"2026-07-15T13:19:08.685643Z","user_id":"eef6fe72-24c4-4b24-b211-18856d217265"}],"is_anonymous":false,"last_sign_in_at":"2026-07-26T10:00:21.857759571Z","phone":"","role":"authenticated","updated_at":"2026-07-26T10:00:21.873059Z","user_metadata":{"email_verified":true}}} null
+[00:07:32.921] Browser LOG     USER: {"app_metadata":{"provider":"email","providers":["email"]},"aud":"authenticated","confirmed_at":"2026-07-15T13:19:08.69545Z","created_at":"2026-07-15T13:19:08.667645Z","email":"admin@chytarium.com","email_confirmed_at":"2026-07-15T13:19:08.69545Z","id":"eef6fe72-24c4-4b24-b211-18856d217265","identities":[{"created_at":"2026-07-15T13:19:08.685643Z","email":"admin@chytarium.com","id":"eef6fe72-24c4-4b24-b211-18856d217265","identity_data":{"email":"admin@chytarium.com","email_verified":false,"phone_verified":false,"sub":"eef6fe72-24c4-4b24-b211-18856d217265"},"identity_id":"26b0abf5-5560-4f7a-af52-b055fa44ac3b","last_sign_in_at":"2026-07-15T13:19:08.685576Z","provider":"email","updated_at":"2026-07-15T13:19:08.685643Z","user_id":"eef6fe72-24c4-4b24-b211-18856d217265"}],"is_anonymous":false,"last_sign_in_at":"2026-07-26T10:00:21.857759571Z","phone":"","role":"authenticated","updated_at":"2026-07-26T10:00:21.873059Z","user_metadata":{"email_verified":true}}
+[00:07:32.921] Browser LOG     Переходимо в адмінку
+[00:07:33.176] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:35.422] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:35.567] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:35.645] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:35.646] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:35.872] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:36.383] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:36.582] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:07:36.586] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:36.590] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:36.780] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:39.503] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:41.983] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:42.096] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:43.865] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:45.677] Server  LOG     ○ Compiling /admin/orders ...
+[00:07:46.884] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:46.943] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:47.346] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:47.412] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:47.425] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:07:48.216] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:10:40.909] Server  LOG     ✓ Compiled in 108ms
+[00:10:56.330] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:10:56.501] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:10:58.484] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:10:59.734] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:11:01.875] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:11:04.011] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:11:05.474] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:11:05.641] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:11:05.691] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:11:05.864] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:11:05.874] Server  LOG     PROXY USER: "admin@chytarium.com"
+[00:11:21.503] Server  LOG     PROXY USER: undefined
+[00:11:24.507] Server  LOG     ○ Compiling / ...
+[00:11:26.013] Server  LOG     PROXY USER: undefined
+[00:11:26.024] Server  LOG     PROXY USER: undefined
+[00:11:26.028] Server  LOG     PROXY USER: undefined
+[00:11:26.045] Server  LOG     PROXY USER: undefined
+[00:11:26.063] Server  LOG     PROXY USER: undefined
+[00:11:26.256] Server  LOG     DATA: [{...},{...},{...},{...},{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:11:26.406] Server  LOG     DATA: [{...},{...},{...},{...},{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:11:26.548] Server  LOG     PROXY USER: undefined
+[00:11:26.569] Server  LOG     PROXY USER: undefined
+[00:11:26.662] Server  LOG     PROXY USER: undefined
+[00:11:26.670] Server  LOG     PROXY USER: undefined
+[00:11:26.674] Server  LOG     PROXY USER: undefined
+[00:11:26.860] Server  LOG     PROXY USER: undefined
+[00:11:27.077] Server  LOG     PROXY USER: undefined
+[00:11:27.090] Server  LOG     PROXY USER: undefined
+[00:11:35.556] Server  LOG     PROXY USER: undefined
+[00:11:35.754] Server  LOG     DATA: [{...},{...},{...},{...},{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:11:36.207] Server  LOG     PROXY USER: undefined
+[00:11:37.728] Server  LOG     PROXY USER: undefined
+[00:11:37.742] Server  LOG     PROXY USER: undefined
+[00:11:37.745] Server  LOG     PROXY USER: undefined
+[00:11:37.754] Server  LOG     DATA: [{...},{...},{...},{...},{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:11:37.936] Browser LOG     {"cart":[{"created_at":"2026-06-11T12:06:02.948016+00:00","id":3,"image":"/books/book1.jpg","price":180,"quantity":1,"title":"1984"}]}
+[00:11:37.936] Browser LOG     [2;38;2;124;124;124m%s[0m {"cart":[{"created_at":"2026-06-11T12:06:02.948016+00:00","id":3,"image":"/books/book1.jpg","price":180,"quantity":1,"title":"1984"}]}
+[00:11:37.948] Server  LOG     PROXY USER: undefined
+[00:11:37.950] Server  LOG     PROXY USER: undefined
+[00:11:37.953] Server  LOG     PROXY USER: undefined
+[00:11:39.284] Server  LOG     PROXY USER: undefined
+[00:11:41.896] Server  LOG     PROXY USER: undefined
+[00:11:41.901] Server  LOG     PROXY USER: undefined
+[00:11:41.905] Server  LOG     PROXY USER: undefined
+[00:11:41.923] Server  LOG     PROXY USER: undefined
+[00:11:41.927] Server  LOG     PROXY USER: undefined
+[00:11:42.362] Server  LOG     PROXY USER: undefined
+[00:11:42.372] Server  LOG     PROXY USER: undefined
+[00:11:42.376] Server  LOG     PROXY USER: undefined
+[00:11:42.380] Server  LOG     PROXY USER: undefined
+[00:11:42.385] Server  LOG     PROXY USER: undefined
+[00:11:42.424] Server  LOG     PROXY USER: undefined
+[00:11:42.708] Server  LOG     PROXY USER: undefined
+[00:11:43.008] Server  LOG     PROXY USER: undefined
+[00:11:43.011] Server  LOG     PROXY USER: undefined

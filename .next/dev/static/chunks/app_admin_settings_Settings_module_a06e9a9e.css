@@ -1,0 +1,102 @@
+/* [project]/app/admin/settings/Settings.module.css [app-client] (css) */
+.Settings-module__nQuRxq__page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.Settings-module__nQuRxq__title {
+  color: #2d3748;
+  margin-bottom: 30px;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.Settings-module__nQuRxq__form {
+  background: #fff;
+  border-radius: 16px;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+  display: flex;
+  box-shadow: 0 8px 24px #00000014;
+}
+
+.Settings-module__nQuRxq__row {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  display: grid;
+}
+
+.Settings-module__nQuRxq__group {
+  flex-direction: column;
+  display: flex;
+}
+
+.Settings-module__nQuRxq__group label {
+  color: #4b5563;
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.Settings-module__nQuRxq__group input {
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  font-size: 15px;
+  transition: all .3s;
+}
+
+.Settings-module__nQuRxq__group input:focus {
+  border-color: #d19a5b;
+  outline: none;
+  box-shadow: 0 0 0 3px #d19a5b33;
+}
+
+.Settings-module__nQuRxq__actions {
+  justify-content: flex-end;
+  display: flex;
+}
+
+.Settings-module__nQuRxq__button {
+  color: #fff;
+  cursor: pointer;
+  background: #d19a5b;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all .3s;
+}
+
+.Settings-module__nQuRxq__button:hover {
+  background: #b98347;
+}
+
+@media (max-width: 768px) {
+  .Settings-module__nQuRxq__page {
+    padding: 20px;
+  }
+
+  .Settings-module__nQuRxq__row {
+    grid-template-columns: 1fr;
+  }
+
+  .Settings-module__nQuRxq__title {
+    font-size: 32px;
+  }
+
+  .Settings-module__nQuRxq__actions {
+    justify-content: stretch;
+  }
+
+  .Settings-module__nQuRxq__button {
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=app_admin_settings_Settings_module_a06e9a9e.css.map*/

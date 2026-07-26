@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/components/StoreMap/StoreMap.module.css"],"sourcesContent":[".heroAboutTitle {\n  font-size: 24px;\n  line-height: 36px;\n\n  padding: 40px 20px;\n\n  text-align: center;\n\n  background-color: white;\n}\n\n\n@media screen and (min-width: 768px) {\n  .heroAboutTitle {\n    font-size: 32px;\n    line-height: 48px;\n\n    padding-top: 80px;\n    padding-bottom: 60px;\n    padding-left: 160px;\n\n    text-align: left;\n  }\n}"],"names":[],"mappings":"AAAA;;;;;;;;AAYA;EACE"}}]
-}

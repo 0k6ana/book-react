@@ -1,1 +1,10 @@
-{}
+{
+  "[project]/app/components/StoreMapInner/StoreMapInner.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/app/components/StoreMapInner/StoreMapInner.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/node_modules_45c9bb4c._.js",
+      "static/chunks/app_components_StoreMapInner_StoreMapInner_tsx_9d956ab4._.js",
+      "static/chunks/app_components_StoreMapInner_StoreMapInner_tsx_f3ae4aed._.js"
+    ]
+  }
+}

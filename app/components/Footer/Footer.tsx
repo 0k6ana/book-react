@@ -1,3 +1,4 @@
+"use client"
 import Link from "next/link";
 import Image from "next/image";
 
@@ -66,9 +67,18 @@ export default function Footer() {
                 alt="location"
               />
 
-              <span>
-                Всі магазини тут
-              </span>
+            <Link
+  href="/about#map"
+  onClick={() => {
+    setTimeout(() => {
+      document.getElementById("map")?.scrollIntoView({
+        behavior: "smooth",
+      });
+    }, 300);
+  }}
+>
+  Всі магазини тут
+</Link>
             </li>
 
             <li className={styles.contactItem}>

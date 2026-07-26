@@ -6,6 +6,7 @@ import Image from "next/image";
 
 import styles from "./Header.module.css";
 
+import { useCart } from "@/app/context/CartContext";
 import MobileModal from "../MobileModal/MobileModal";
 
 import {
@@ -15,6 +16,13 @@ import {
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
+
+  const { cart } = useCart();
+
+const cartCount = cart.reduce(
+  (sum, item) => sum + item.quantity,
+  0
+);
 
   return (
     <header className={styles.header}>
@@ -43,15 +51,20 @@ export default function Header() {
         </nav>
 
         <div className={styles.actions}>
-          <button className={styles.cartBtn}>
-            <Image
-              src="/icons/basket.svg"
-              width={24}
-              height={24}
-              alt="basket"
-            />
-          </button>
+          <Link href="/cart" className={styles.cartBtn}>
+          <Image
+           src="/icons/basket.svg"
+           width={24}
+           height={24}
+           alt="basket"
+  />
 
+  {cartCount > 0 && (
+    <span className={styles.cartCount}>
+      {cartCount}
+    </span>
+  )}
+</Link>
           <span className={styles.divider}>|</span>
 
           <button

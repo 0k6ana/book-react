@@ -1,0 +1,59 @@
+/* [project]/app/components/AdminSidebar/AdminSidebar.module.css [app-client] (css) */
+.AdminSidebar-module__WYoexG__sidebar {
+  color: #374151;
+  background: #f2d7be;
+  flex-direction: column;
+  width: 260px;
+  min-height: 100vh;
+  padding: 30px 20px;
+  display: flex;
+}
+
+.AdminSidebar-module__WYoexG__logo {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.AdminSidebar-module__WYoexG__menu {
+  flex-direction: column;
+  gap: 12px;
+  display: flex;
+}
+
+.AdminSidebar-module__WYoexG__link {
+  color: #374151;
+  border-radius: 10px;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  text-decoration: none;
+  transition: all .3s;
+  display: flex;
+}
+
+.AdminSidebar-module__WYoexG__link:hover, .AdminSidebar-module__WYoexG__active {
+  color: #fff;
+  background: #d4a373;
+}
+
+.AdminSidebar-module__WYoexG__link svg {
+  font-size: 18px;
+}
+
+@media (max-width: 900px) {
+  .AdminSidebar-module__WYoexG__sidebar {
+    width: 80px;
+  }
+
+  .AdminSidebar-module__WYoexG__logo {
+    font-size: 16px;
+  }
+
+  .AdminSidebar-module__WYoexG__link span:last-child {
+    display: none;
+  }
+}
+
+/*# sourceMappingURL=app_components_AdminSidebar_AdminSidebar_module_css_bad6b30c._.single.css.map*/

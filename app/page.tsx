@@ -8,6 +8,7 @@ import Header from "./components/Header/Header";
 import EditorsChoice from "./components/EditorsChoice/EditorsChoice";
 
 
+
 export default function HomePage() {
   return (
     <>

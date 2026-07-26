@@ -1,0 +1,26 @@
+/* [project]/app/components/AdminLayout/AdminLayout.module.css [app-client] (css) */
+.AdminLayout-module__jkiR7W__wrapper {
+  background: #f5f6fa;
+  min-height: 100vh;
+  display: flex;
+}
+
+.AdminLayout-module__jkiR7W__content {
+  flex-direction: column;
+  flex: 1;
+  display: flex;
+}
+
+.AdminLayout-module__jkiR7W__main {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .AdminLayout-module__jkiR7W__main {
+    padding: 20px;
+  }
+}
+
+/*# sourceMappingURL=app_components_AdminLayout_AdminLayout_module_css_bad6b30c._.single.css.map*/

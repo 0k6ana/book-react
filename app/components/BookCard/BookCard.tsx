@@ -1,23 +1,22 @@
-'use client';
+"use client";
 
-import styles from './BookCard.module.css';
+import styles from "./BookCard.module.css";
+import { useCart } from "@/app/context/CartContext";
 
 type Book = {
   id: number;
   title: string;
-  price: string;
+  price: number;
   image: string;
 };
 
 type BookCardProps = {
   book: Book;
-  onBuy: (book: Book) => void;
 };
 
-export default function BookCard({
-  book,
-  onBuy,
-}: BookCardProps) {
+export default function BookCard({ book }: BookCardProps) {
+  const { addToCart } = useCart();
+
   return (
     <div className={styles.bookCard}>
       <img
@@ -33,12 +32,19 @@ export default function BookCard({
 
         <div className={styles.bookCardBottom}>
           <span className={styles.bookCardPrice}>
-            {book.price}
+            {book.price} грн
           </span>
 
           <button
             className={styles.bookCardButton}
-            onClick={() => onBuy(book)}
+            onClick={() =>
+              addToCart({
+          id: book.id,
+          title: book.title,
+          price: book.price,
+          image: book.image,
+        })
+      }
           >
             Купити
           </button>
@@ -47,4 +53,3 @@ export default function BookCard({
     </div>
   );
 }
-

@@ -1,6 +1,11 @@
 {
-  "/_not-found/page": "app/_not-found/page.js",
   "/about/page": "app/about/page.js",
+  "/admin/books/page": "app/admin/books/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/orders/page": "app/admin/orders/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/reviews/page": "app/admin/reviews/page.js",
+  "/admin/settings/page": "app/admin/settings/page.js",
   "/catalog/page": "app/catalog/page.js",
   "/page": "app/page.js"
 }

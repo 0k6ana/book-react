@@ -1,0 +1,48 @@
+/* [project]/app/components/DashboardCard/DashboardCard.module.css [app-client] (css) */
+.DashboardCard-module__p1RAHq__card {
+  background: #fff;
+  border-radius: 16px;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  transition: all .3s;
+  display: flex;
+  box-shadow: 0 4px 20px #00000014;
+}
+
+.DashboardCard-module__p1RAHq__card:hover {
+  background-color: #ebc89e;
+  transform: translateY(-4px);
+}
+
+.DashboardCard-module__p1RAHq__icon {
+  color: #fff;
+  border-radius: 14px;
+  justify-content: center;
+  align-items: center;
+  width: 65px;
+  height: 65px;
+  font-size: 28px;
+  display: flex;
+}
+
+.DashboardCard-module__p1RAHq__info {
+  flex-direction: column;
+  display: flex;
+}
+
+.DashboardCard-module__p1RAHq__info h3 {
+  color: #6b7280;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.DashboardCard-module__p1RAHq__info p {
+  color: #111827;
+  margin-top: 8px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/*# sourceMappingURL=app_components_DashboardCard_DashboardCard_module_77764d53.css.map*/

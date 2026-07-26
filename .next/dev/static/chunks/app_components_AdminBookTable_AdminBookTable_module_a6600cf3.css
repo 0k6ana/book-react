@@ -1,0 +1,108 @@
+/* [project]/app/components/AdminBookTable/AdminBookTable.module.css [app-client] (css) */
+.AdminBookTable-module__H-ZGKW__wrapper {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.AdminBookTable-module__H-ZGKW__table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 900px;
+}
+
+.AdminBookTable-module__H-ZGKW__table th {
+  text-align: left;
+  color: #333;
+  background: #f8f8f8;
+  padding: 18px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.AdminBookTable-module__H-ZGKW__table td {
+  vertical-align: middle;
+  border-top: 1px solid #ececec;
+  padding: 18px;
+}
+
+.AdminBookTable-module__H-ZGKW__table tbody tr:hover {
+  background: #fafafa;
+}
+
+.AdminBookTable-module__H-ZGKW__image {
+  object-fit: cover;
+  border-radius: 8px;
+  width: 60px;
+  height: 85px;
+}
+
+.AdminBookTable-module__H-ZGKW__actions {
+  gap: 10px;
+  display: flex;
+}
+
+.AdminBookTable-module__H-ZGKW__editButton {
+  color: #fff;
+  cursor: pointer;
+  background: #1f8a70;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  transition: all .3s;
+}
+
+.AdminBookTable-module__H-ZGKW__editButton:hover {
+  background: #16745d;
+}
+
+.AdminBookTable-module__H-ZGKW__deleteButton {
+  color: #fff;
+  cursor: pointer;
+  background: #d64045;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  transition: all .3s;
+}
+
+.AdminBookTable-module__H-ZGKW__deleteButton:hover {
+  background: #bb2e34;
+}
+
+.AdminBookTable-module__H-ZGKW__empty {
+  text-align: center;
+  color: #666;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 80px;
+  font-size: 20px;
+}
+
+@media (max-width: 768px) {
+  .AdminBookTable-module__H-ZGKW__table {
+    min-width: 700px;
+  }
+
+  .AdminBookTable-module__H-ZGKW__table th, .AdminBookTable-module__H-ZGKW__table td {
+    padding: 12px;
+  }
+
+  .AdminBookTable-module__H-ZGKW__image {
+    width: 50px;
+    height: 70px;
+  }
+
+  .AdminBookTable-module__H-ZGKW__actions {
+    flex-direction: column;
+  }
+
+  .AdminBookTable-module__H-ZGKW__editButton, .AdminBookTable-module__H-ZGKW__deleteButton {
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=app_components_AdminBookTable_AdminBookTable_module_a6600cf3.css.map*/

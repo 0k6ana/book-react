@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/components/AdminLayout/AdminLayout.module.css"],"sourcesContent":[".wrapper {\n  display: flex;\n  min-height: 100vh;\n  background: #f5f6fa;\n}\n\n.content {\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n}\n\n.main {\n  flex: 1;\n  padding: 32px;\n  overflow-y: auto;\n}\n\n@media (max-width: 768px) {\n  .main {\n    padding: 20px;\n  }\n}"],"names":[],"mappings":"AAAA;;;;;;AAMA;;;;;;AAMA;;;;;;AAMA;EACE"}}]
+}

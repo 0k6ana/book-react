@@ -1,6 +1,13 @@
+"use client";
 import styles from "./CatalogHero.module.css";
 
-export default function CatalogHero() {
+type Props = {
+  search: string;
+  setSearch: React.Dispatch<React.SetStateAction<string>>;
+};
+
+export default function CatalogHero({  search,
+  setSearch,}:Props){
   return (
     <section className={styles.heroCatalog}>
       <h1 className={styles.title}>
@@ -12,10 +19,12 @@ export default function CatalogHero() {
       </p>
 
       <div className={styles.controls}>
-        <input
-          className={styles.input}
-          placeholder="Пошук за назвою або автором"
-        />
+    <input
+     className={styles.input}
+     placeholder="Пошук за назвою або автором"
+     value={search}
+    onChange={(e) => setSearch(e.target.value)}
+/>
 
         <select className={styles.select}>
           <option>Спочатку нові</option>
